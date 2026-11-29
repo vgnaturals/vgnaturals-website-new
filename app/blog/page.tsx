@@ -5,10 +5,10 @@ import QuoteStrip from '@/components/QuoteStrip';
 import {buyerGuides} from '@/data/buyer-guides';
 
 export const metadata:Metadata={
- title:"Essential Oil, Hydrosol & Agricultural Buying Guides",
+ title:"Botanical Journal | Essential Oils, Hydrosols & Buyer Guides",
  description:"Explore essential oil and hydrosol sourcing guides for Indian cosmetic manufacturers, soap makers and bulk buyers. Learn crop identity and procurement checks.",
  alternates:{canonical:'/blog'},
- openGraph:{title:'Essential Oil & Hydrosol Buyer Guides | VG Naturals',description:'Compare Lemongrass, Tulsi and Basil sourcing requirements, samples, documentation and B2B quotes from VG Naturals, Lucknow.',url:'/blog',type:'website'}
+ openGraph:{title:'Botanical Journal | VG Naturals',description:'Compare Lemongrass, Tulsi and Basil sourcing requirements, samples, documentation and B2B quotes from VG Naturals, Lucknow.',url:'/blog',type:'website'}
 };
 
 const topicGroups=[
@@ -27,12 +27,12 @@ export default function Blog(){
  const articles=Object.entries(buyerGuides).sort((a,b)=>(b[1].updated||'').localeCompare(a[1].updated||''));
  const base='https://www.vgnaturals.com';
  const schema={'@context':'https://schema.org','@graph':[
-  {'@type':'CollectionPage','@id':base+'/blog#collection',name:'Essential Oil, Hydrosol & Botanical Buyer Guides',url:base+'/blog',description:'Buying guidance for manufacturers, formulators and botanical sourcing teams in India.',inLanguage:'en-IN',publisher:{'@id':base+'/#organization'},mainEntity:{'@type':'ItemList',itemListElement:articles.map(([slug,post],index)=>({'@type':'ListItem',position:index+1,name:post.title,url:base+'/blog/'+slug}))}},
-  {'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Home',item:base+'/'},{'@type':'ListItem',position:2,name:'Buyer Guides',item:base+'/blog'}]}
+  {'@type':'CollectionPage','@id':base+'/blog#collection',name:'VG Naturals Botanical Journal',url:base+'/blog',description:'Buying guidance for manufacturers, formulators and botanical sourcing teams in India.',inLanguage:'en-IN',publisher:{'@id':base+'/#organization'},mainEntity:{'@type':'ItemList',itemListElement:articles.map(([slug,post],index)=>({'@type':'ListItem',position:index+1,name:post.title,url:base+'/blog/'+slug}))}},
+  {'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Home',item:base+'/'},{'@type':'ListItem',position:2,name:'Botanical Journal',item:base+'/blog'}]}
  ]};
- return <><PageHero eyebrow="Manufacturer & buyer resources" title="Essential Oil, Hydrosol & Botanical Buying Guides" description="Straight answers for cosmetic manufacturers, soap makers, formulators, distributors, restaurants and bulk buyers in India. Compare the product you actually need before sending an enquiry."/>
+ return <><PageHero eyebrow="Botanical science · Manufacturer & buyer resources" title="Botanical Journal" description="Straight answers for cosmetic manufacturers, soap makers, formulators, distributors, restaurants and bulk buyers in India. Compare the product you actually need before sending an enquiry."/>
  <section className="section container">
-  <nav aria-label="Breadcrumb" className="text-sm mb-7"><Link href="/">Home</Link> / <span>Buyer Guides</span></nav>
+  <nav aria-label="Breadcrumb" className="text-sm mb-7"><Link href="/">Home</Link> / <span>Botanical Journal</span></nav>
   <div className="card p-6 sm:p-10">
    <p className="eyebrow">Start here</p>
    <h2 className="mt-3">How to source botanical ingredients from VG Naturals</h2>
