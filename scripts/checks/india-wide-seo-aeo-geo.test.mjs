@@ -137,3 +137,14 @@ test('city cards retain sourcing routes and expose independent map locality link
   assert.ok(cityCards.includes('{c.place}'));
   assert.ok(cityCards.includes('not VG Naturals branch addresses'));
 });
+
+test('footer ends with a shared city-name Google Maps directory without inventing branches',()=>{
+  assert.ok(footer.includes("import {cities,pinMap} from '@/data/cities'"));
+  assert.ok(footer.includes('aria-label="Major Indian cities on Google Maps"'));
+  assert.ok(footer.includes('cities.map(city=>'));
+  assert.ok(footer.includes('href={pinMap(city)} target="_blank" rel="noopener noreferrer"'));
+  assert.ok(footer.includes('{city.name}'));
+  assert.ok(footer.includes('not VG Naturals branch addresses'));
+  assert.ok(footer.indexOf('className={styles.cityDirectory}')>footer.indexOf('className={styles.bottom}'));
+  assert.ok(source('components/Footer.module.css').includes('.cityDirectory'));
+});
