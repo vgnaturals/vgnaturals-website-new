@@ -1,3 +1,4 @@
+import RelatedJournal from '@/components/RelatedJournal';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -61,6 +62,7 @@ export default async function BotanicalRange({ params }: { params: Promise<{ slu
       </section>
       <section className="mt-12" aria-labelledby="range-questions"><h2 id="range-questions">{r.name} buyer questions</h2><div className="mt-6 space-y-6">{r.questions.map(([q,a])=><section key={q}><h3 className="text-xl font-semibold">{q}</h3><p className="mt-2 max-w-4xl leading-7">{a}</p></section>)}</div></section>
       <p className="mt-8 text-sm text-slate-600">Buying guidance updated <time dateTime={r.slug==='vetiver' ? '2026-11-27' : r.slug==='chamomile' ? '2026-11-26' : '2026-11-05'}>{r.slug==='vetiver' ? '27 November 2026' : r.slug==='chamomile' ? '26 November 2026' : '5 November 2026'}</time>. Confirm stock, specifications and commercial terms before ordering.</p>
+      <RelatedJournal botanical={r.slug}/>
       <nav aria-label="Other botanical ranges" className="mt-10 flex flex-wrap gap-5">{botanicalRanges.filter(x=>x.slug!==r.slug).map(x=><Link className="underline text-green-900" key={x.slug} href={'/botanicals/'+x.slug}>{x.name} products — {x.botanical}</Link>)}<Link className="underline" href="/contact">Contact our Lucknow team</Link></nav>
     </section><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema).replace(/</g,'\\u003c')}}/>
   </>;
