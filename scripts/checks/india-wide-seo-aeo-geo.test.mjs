@@ -71,7 +71,11 @@ test('sitewide footer makes important botanical products crawlable from every pa
   assert.ok(footer.includes('aria-label="Browse VG Naturals botanical products"'));
   assert.ok(footer.includes('delivery feasibility') || footer.includes('Delivery feasibility'));
   const links=[...footer.matchAll(/\['(\/products\/[^']+)','[^']+'\]/g)].map(m=>m[1]);
-  assert.equal(links.length,10);
+  assert.equal(links.length,15);
+  for (const slug of ['german-chamomile-oil','chamomile-hydrosol','chamomile-flowers','vetiver-oil','vetiver-hydrosol']) assert.ok(links.includes('/products/'+slug));
+  assert.ok(footer.includes('https://maps.app.goo.gl/DKijZJYgtTrcKpzG9'));
+  assert.ok(footer.includes('https://wa.me/919044210088'));
+  assert.ok(footer.includes('tel:+919044210088'));
   assert.equal(new Set(links).size,links.length);
   for(const href of links)assert.ok(cleanUrl(href),'Non-existent footer target: '+href);
   assert.ok(source('components/Footer.module.css').includes('.productIndex'));
@@ -121,3 +125,15 @@ test('sitemap modification dates reflect edited substantive hub pages only',()=>
 });
 
 test('five newly priced products have exact catalogue packs',()=>{const expected={"german-chamomile-oil":{"label":"50 g","price":2998},"chamomile-hydrosol":{"label":"100 ml","price":360},"chamomile-flowers":{"label":"100 g","price":798},"vetiver-oil":{"label":"10 ml","price":660},"vetiver-hydrosol":{"label":"100 ml","price":440}};for(const [slug,variant] of Object.entries(expected)){const p=products.find(p=>p.slug===slug);assert.equal(p.status,'ready');assert.deepEqual(p.variants,[variant]);assert.ok(p.b2bAvailable);}});
+
+test('city cards retain sourcing routes and expose independent map locality links',()=>{
+  const citySource=source('data/cities.ts');
+  const cityCards=source('components/CityCards.tsx');
+  assert.equal([...citySource.matchAll(/"place":\s*"[^"]+"/g)].length,20);
+  assert.ok(citySource.includes('city.place+'));
+  assert.ok(citySource.includes('https://www.google.com/maps/search/?api=1&query='));
+  assert.ok(cityCards.includes('href={cityPath(c,p?.slug)}'));
+  assert.ok(cityCards.includes('href={pinMap(c)}'));
+  assert.ok(cityCards.includes('{c.place}'));
+  assert.ok(cityCards.includes('not VG Naturals branch addresses'));
+});
