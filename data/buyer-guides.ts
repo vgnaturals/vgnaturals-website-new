@@ -1,4 +1,4 @@
-import { tulsiBenefitsGuide } from './tulsi-benefits-guide';
+import { tulsiBenefitsGuide } from './tulsi-benefits-guide.ts';
 export type BuyerGuide={title:string;summary:string;sections:{heading:string;text:string}[];links:{href:string;label:string}[];updated?:string;published?:string;sources?:{href:string;label:string}[];videoId?:string;thumbnail?:string;thumbnailAlt?:string;botanicalTags?:string[];categoryTags?:string[];productTags?:string[]};
 export const buyerGuides:Record<string,BuyerGuide>={
  'what-is-tulsi-benefits-uses':tulsiBenefitsGuide,
