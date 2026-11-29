@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import {Facebook, Instagram, Mail, MapPin, MessageCircle, Phone} from 'lucide-react';
 import styles from './Footer.module.css';
+import {cities,pinMap} from '@/data/cities';
 const explore = [['/products','All products'],['/categories','Categories'],['/botanicals/chamomile','Chamomile range'],['/botanicals/vetiver','Vetiver range'],['/about','About us'],['/blog','Botanical Journal']];
 const business = [['/bulk-supply','Bulk supply'],['/contract-farming','Contract farming'],['/industries','Industries'],['/catalogue','Catalogue'],['/coming-soon','Coming soon'],['/contact','Contact us']];
 const policies = [['/privacy-policy','Privacy'],['/terms-and-conditions','Terms'],['/shipping-policy','Shipping'],['/refund-policy','Refunds'],['/cancellation-policy','Cancellation']];
@@ -52,6 +53,12 @@ export default function Footer(){
   </nav>
   <div className={styles.bottom}><p>© {new Date().getFullYear()} VG Naturals Private Limited.</p><nav aria-label="Footer policies">{policies.map(([href,label])=><Link key={href} href={href}>{label}</Link>)}</nav></div>
   <p className={styles.note}>Packaging and courier charges are not included. Product availability and commercial terms are subject to confirmation.</p>
+  <nav className={styles.cityDirectory} aria-label="Major Indian cities on Google Maps">
+    <h3><MapPin size={16} aria-hidden="true"/> Major Indian Cities</h3>
+    <p>Select a city to open its reference locality on Google Maps.</p>
+    <ul>{cities.map(city=><li key={city.slug}><a href={pinMap(city)} target="_blank" rel="noopener noreferrer" title={city.place+', '+city.state+' · PIN '+city.pin} aria-label={'Open '+city.name+' — '+city.place+' on Google Maps (new tab)'}>{city.name}<span aria-hidden="true">↗</span></a></li>)}</ul>
+    <p className={styles.cityDisclaimer}>Location references only, not VG Naturals branch addresses. Delivery feasibility is confirmed on enquiry.</p>
+  </nav>
   </div>
  </footer>;
 }
