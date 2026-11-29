@@ -3,7 +3,7 @@ import Link from 'next/link';
 import {useState} from 'react';
 import {Phone} from 'lucide-react';
 import {useCart} from './CartProvider';
-const links=[['/','Home'],['/products','Products'],['/categories','Categories'],['/industries','Industries'],['/bulk-supply','Bulk Supply'],['/coming-soon','Coming Soon'],['/contract-farming','Contract Farming'],['/about','About Us'],['/catalogue','Catalogue'],['/blog','Blog'],['/contact','Contact']];
+const links=[['/','Home'],['/products','Products'],['/categories','Categories'],['/industries','Industries'],['/bulk-supply','Bulk Supply'],['/coming-soon','Coming Soon'],['/contract-farming','Contract Farming'],['/about','About Us'],['/catalogue','Catalogue'],['/blog','Botanical Journal'],['/contact','Contact']];
 export default function Header(){
  const [open,setOpen]=useState(false);const {items}=useCart();
  return <header className="site-header">
