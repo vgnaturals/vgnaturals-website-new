@@ -22,8 +22,8 @@ export default function EnquiryLocation() {
           <div className={styles.map}>
             <iframe src={mapsEmbed} title="Find VG Naturals on Google Maps" width="600" height="350" loading="lazy" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" />
           </div>
-          <address className={styles.address}>1248 Royal City Phase 2, Aurangabad Jagir, B R A University, Lucknow – 226025, Uttar Pradesh, India</address>
-          <div className={styles.actions}><a href={mapsLink} className="btn">View Location &amp; Directions</a><a href="tel:+919044210088" className={styles.call}>Call +91 90442 10088</a></div>
+          <address className={styles.address}><a className="underline" href={mapsLink} target="_blank" rel="noopener noreferrer">1248 Royal City Phase 2, Aurangabad Jagir, B R A University, Lucknow – 226025, Uttar Pradesh, India ↗</a></address>
+          <div className={styles.actions}><a href={mapsLink} className="btn">View Location &amp; Directions</a><a href="https://wa.me/919044210088" target="_blank" rel="noopener noreferrer" className={styles.call}>WhatsApp +91 90442 10088 ↗</a><a href="tel:+919044210088" className={styles.call}>Call our team</a></div>
           <p className={styles.note}>Please contact our team before planning a visit.</p>
         </div>
       </div>

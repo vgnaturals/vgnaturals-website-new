@@ -31,7 +31,7 @@ export default function Contact(){
           <p className="eyebrow">Our business</p>
           <h2 className="mt-3">VG NATURALS PRIVATE LIMITED</h2>
           <p className="mt-4 leading-8">VG Naturals grows selected botanicals, including Lemongrass and Tulsi, and works with extraction, distillation and development of essential oils, hydrosols and related products. Our farm-linked range also includes herbal teas and fresh botanical formats. We welcome manufacturers, formulators, soap makers, private-label brands, distributors and other business buyers. Share the exact product, quantity and application for a useful quotation.</p>
-          <address className="mt-5 not-italic leading-7">{businessAddress}</address>
+          <address className="mt-5 not-italic leading-7"><a className="underline" href={mapsUrl} target="_blank" rel="noopener noreferrer">{businessAddress} ↗</a></address>
           <p className="mt-3 text-sm leading-6">Business buyers and visitors are welcome at our Lucknow location during working hours. Please call ahead to arrange a product discussion or collection; product availability and any farm or processing-site visit must be confirmed separately.</p>
           <div className="mt-6 flex flex-wrap gap-3">
             <a className="btn" href="tel:+919044210088">Call +91 90442 10088</a>

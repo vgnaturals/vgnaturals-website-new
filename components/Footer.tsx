@@ -4,6 +4,7 @@ import styles from './Footer.module.css';
 const explore = [['/products','All products'],['/categories','Categories'],['/botanicals/chamomile','Chamomile range'],['/botanicals/vetiver','Vetiver range'],['/about','About us'],['/blog','Botanical Journal']];
 const business = [['/bulk-supply','Bulk supply'],['/contract-farming','Contract farming'],['/industries','Industries'],['/catalogue','Catalogue'],['/coming-soon','Coming soon'],['/contact','Contact us']];
 const policies = [['/privacy-policy','Privacy'],['/terms-and-conditions','Terms'],['/shipping-policy','Shipping'],['/refund-policy','Refunds'],['/cancellation-policy','Cancellation']];
+const mapsUrl = 'https://maps.app.goo.gl/DKijZJYgtTrcKpzG9';
 const whatsapp = 'https://wa.me/919044210088?text='+encodeURIComponent('Hello VG Naturals, I would like to discuss a product requirement.');
 const discover = [
  ['/products/lemongrass-essential-oil','Lemongrass Essential Oil'],
@@ -16,6 +17,11 @@ const discover = [
  ['/products/herbal-tulsi-tea-pouch','Tulsi Tea Pouch'],
  ['/products/fresh-tulsi-leaves','Fresh Tulsi Leaves'],
  ['/products/fresh-basil-leaves','Fresh Basil Leaves'],
+ ['/products/german-chamomile-oil','German Chamomile Essential Oil'],
+ ['/products/chamomile-hydrosol','Chamomile Hydrosol'],
+ ['/products/chamomile-flowers','Chamomile Flowers'],
+ ['/products/vetiver-oil','Vetiver (Khus) Essential Oil'],
+ ['/products/vetiver-hydrosol','Vetiver (Khus) Hydrosol'],
 ] as const;
 export default function Footer(){
  return <footer className={styles.footer}>
@@ -32,9 +38,10 @@ export default function Footer(){
    <nav className={styles.linkGroup} aria-label="Footer explore"><h3>Explore</h3><ul>{explore.map(([href,label])=><li key={href}><Link href={href}>{label}</Link></li>)}</ul></nav>
    <nav className={styles.linkGroup} aria-label="Footer business"><h3>For business</h3><ul>{business.map(([href,label])=><li key={href}><Link href={href}>{label}</Link></li>)}</ul></nav>
    <div className={styles.contact}><h3>Get in touch</h3>
-    <a href="tel:+919044210088" className={styles.contactRow}><Phone size={18} aria-hidden="true"/><span><small>Call us</small>+91 90442 10088</span></a>
+    <a href={whatsapp} target="_blank" rel="noopener noreferrer" className={`${styles.contactRow} ${styles.whatsappContact}`} aria-label="Chat on WhatsApp with VG Naturals at +91 90442 10088"><MessageCircle size={20} aria-hidden="true"/><span><small>WhatsApp us</small><strong>+91 90442 10088</strong></span><span className={styles.contactArrow} aria-hidden="true">↗</span></a>
+    <a href="tel:+919044210088" className={styles.contactRow}><Phone size={18} aria-hidden="true"/><span><small>Prefer a phone call?</small>Call our team</span></a>
     <a href="mailto:vgnaturalspvtltd@gmail.com" className={styles.contactRow}><Mail size={18} aria-hidden="true"/><span><small>Email us</small>vgnaturalspvtltd@gmail.com</span></a>
-    <div className={styles.contactRow}><MapPin size={18} aria-hidden="true"/><address>1248 Royal City Phase 2, Aurangabad Jagir, B R A University, Lucknow – 226025, Uttar Pradesh, India</address></div>
+    <a href={mapsUrl} target="_blank" rel="noopener noreferrer" className={`${styles.contactRow} ${styles.mapContact}`} aria-label="Open VG Naturals business address in Google Maps"><MapPin size={18} aria-hidden="true"/><span><small>Visit our Lucknow location</small><address>1248 Royal City Phase 2, Aurangabad Jagir, B R A University, Lucknow – 226025, Uttar Pradesh, India</address><span className={styles.mapLabel}>View on Google Maps ↗</span></span></a>
    </div>
   </div>
   <nav className={styles.productIndex} aria-label="Browse VG Naturals botanical products">
