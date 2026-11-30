@@ -116,7 +116,7 @@ test('product titles/descriptions use verified catalogue content while retaining
 
 test('sitemap modification dates reflect edited substantive hub pages only',()=>{
   for(const href of ["''","'/products'","'/industries'","'/blog'","'/categories/fresh-botanicals'","'/categories/herbal-teas'","'/categories/home-care'","'/categories/agriculture'"]) {
-    assert.ok(sitemap.includes(href+":'2026-11-04'")||sitemap.includes(href+":'2026-11-25'")||(["''","'/products'"].includes(href)&&sitemap.includes(href+":'2026-11-27'")), 'Missing verified lastmod: '+href);
+    assert.ok(sitemap.includes(href+":'2026-11-04'")||sitemap.includes(href+":'2026-11-25'")||(["''","'/products'"].includes(href)&&sitemap.includes(href+":'2026-11-27'"))||(href==="'/blog'"&&sitemap.includes(href+":'2026-11-30'")), 'Missing verified lastmod: '+href);
   }
   assert.ok(sitemap.includes("const base='https://www.vgnaturals.com'"));
   assert.ok(!sitemap.includes("'/checkout'"));
@@ -147,4 +147,22 @@ test('footer ends with a shared city-name Google Maps directory without inventin
   assert.ok(footer.includes('not VG Naturals branch addresses'));
   assert.ok(footer.indexOf('className={styles.cityDirectory}')>footer.indexOf('className={styles.bottom}'));
   assert.ok(source('components/Footer.module.css').includes('.cityDirectory'));
+});
+
+
+test('Basil Journal editorial is linked, tagged, dated and uses the supplied YouTube ID',()=>{
+  const article=buyerGuides['basil-uses-benefits'];
+  assert.ok(article);
+  assert.equal(article.videoId,'m6TIsDtHUyw');
+  assert.equal(article.updated,'2026-11-30');
+  assert.ok(article.botanicalTags.includes('basil'));
+  assert.deepEqual(article.productTags,['basil-essential-oil','basil-hydrosol','basil-tea-bags','fresh-basil-leaves']);
+  for(const slug of article.productTags){
+    assert.ok(products.some(p=>p.slug===slug));
+    assert.ok(article.links.some(link=>link.href==='/products/'+slug));
+    assert.ok(sitemap.includes("'/products/"+slug+"':'2026-11-30'"));
+  }
+  assert.ok(sitemap.includes("'/botanicals/basil':'2026-11-30'"));
+  const length=article.sections.map(s=>s.heading+'\n'+s.text).join('\n\n').length;
+  assert.ok(length>=4800&&length<=5000);
 });
