@@ -108,3 +108,15 @@ test('P3 does not alter existing returns, shipping, stock or certification state
   assert.ok(!product.includes('shippingDetails:'));
   assert.ok(!product.includes('hasMerchantReturnPolicy:'));
 });
+
+
+test('City browsing variants consolidate to crawlable national canonical pages without indexing private routes',()=>{
+  const city=source('app/india/[city]/page.tsx');
+  const cityProduct=source('app/india/[city]/[product]/page.tsx');
+  assert.ok(city.includes("alternates:{canonical:'/products'},robots:{index:true,follow:true}"));
+  assert.ok(cityProduct.includes("alternates:{canonical:'/products/'+p.slug},robots:{index:true,follow:true}"));
+  for(const variant of [city,cityProduct])assert.ok(!/index:\s*false/.test(variant));
+  assert.ok(!sitemapSource.includes('/india/'),'Duplicate variants must stay outside the canonical sitemap');
+  for(const path of ['app/cart/layout.tsx','app/checkout/layout.tsx','app/order-confirmation/page.tsx'])assert.ok(/index:\s*false/.test(source(path)));
+  for(const p of products.filter(p=>p.status!=='coming-soon'))assert.ok(indexedUrls.has('https://www.vgnaturals.com/products/'+p.slug));
+});
