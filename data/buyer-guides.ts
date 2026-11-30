@@ -1,6 +1,8 @@
+import { basilBenefitsGuide } from './basil-benefits-guide.ts';
 import { tulsiBenefitsGuide } from './tulsi-benefits-guide.ts';
 export type BuyerGuide={title:string;summary:string;sections:{heading:string;text:string}[];links:{href:string;label:string}[];updated?:string;published?:string;sources?:{href:string;label:string}[];videoId?:string;thumbnail?:string;thumbnailAlt?:string;botanicalTags?:string[];categoryTags?:string[];productTags?:string[]};
 export const buyerGuides:Record<string,BuyerGuide>={
+ 'basil-uses-benefits':basilBenefitsGuide,
  'what-is-tulsi-benefits-uses':tulsiBenefitsGuide,
 "lemongrass-oil-hydrosol-tea-buying-guide":{
   "title": "Lemongrass Oil, Hydrosol or Tea: Which Product Should You Buy?",
