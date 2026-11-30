@@ -99,6 +99,6 @@ test('all five Chamomile and Vetiver product images are real WebP repository ass
 test('city navigation provides 20 distinct reference PINs and consolidated canonical buyer routes',()=>{
  const city=fs.readFileSync('data/cities.ts','utf8');const cards=fs.readFileSync('components/CityCards.tsx','utf8');
  assert.equal([...city.matchAll(/"pin": "\d{6}"/g)].length,20);assert.ok(city.includes('https://www.google.com/maps/search/?api=1&query='));assert.ok(cards.includes('cityPath(c,p?.slug)'));assert.ok(cards.includes('pinMap(c)'));
- for(const path of ['app/india/[city]/page.tsx','app/india/[city]/[product]/page.tsx']){const route=fs.readFileSync(path,'utf8');assert.ok(route.includes('robots:{index:true,follow:true}'));assert.ok(route.includes("canonical:'/products'"));assert.ok(route.includes('quotePath(c'));}
+ for(const path of ['app/india/[city]/page.tsx','app/india/[city]/[product]/page.tsx']){const route=fs.readFileSync(path,'utf8');assert.ok(route.includes('robots:{index:true,follow:true}'));assert.ok(route.includes(path.includes('[product]')?"canonical:'/products/'+p.slug":"canonical:'/products'"));assert.ok(route.includes('quotePath(c'));}
  assert.ok(!sitemap.includes('/india/'));assert.ok(fs.readFileSync('app/layout.tsx','utf8').includes('<CityCards/><Footer/>'));
 });
