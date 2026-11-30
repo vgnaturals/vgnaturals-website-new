@@ -7,11 +7,11 @@ export const basilBenefitsGuide = {
   "sections": [
     {
       "heading": "What is basil? (बेसिल क्या होता है?)",
-      "text": "Basil is an aromatic herb from the mint family, Lamiaceae. Sweet basil (Ocimum basilicum L.) is recognised for its fragrant leaves and is widely used in cooking, fragrance development and botanical ingredient applications. In Hindi, it is often called बेसिल or मीठी तुलसी (sweet basil), but local names vary. For an accurate identification, especially when ordering raw materials, check the scientific name rather than relying on a common name alone."
+      "text": "Basil is an aromatic herb from the mint family, Lamiaceae. Sweet basil (Ocimum basilicum L.) is valued in cooking, fragrance and botanical ingredient applications. In Hindi, it is often called बेसिल or मीठी तुलसी (sweet basil), but local names vary. When ordering raw materials, check the scientific name rather than a common name alone."
     },
     {
       "heading": "Is basil the same as Tulsi? (तुलसी और बेसिल में क्या अंतर है?)",
-      "text": "No. Sweet basil is Ocimum basilicum, whereas holy basil or Tulsi is Ocimum tenuiflorum (synonym Ocimum sanctum). Both belong to the Ocimum genus, but their aroma and chemical profiles differ. Sweet basil is familiar in dishes such as pesto and pasta; Tulsi has a distinct place in Indian cultural and herbal traditions. For ingredient sourcing, do not substitute one for the other without checking the formulation specification."
+      "text": "No. Sweet basil is Ocimum basilicum, whereas holy basil or Tulsi is Ocimum tenuiflorum (synonym Ocimum sanctum). Both belong to the Ocimum genus, but their aroma and chemical profiles differ. Sweet basil is familiar in pesto and pasta; Tulsi has a distinct place in Indian herbal traditions. For ingredient sourcing, do not substitute one for the other without checking the formulation specification."
     },
     {
       "heading": "What are the uses and benefits of basil?",
@@ -23,7 +23,7 @@ export const basilBenefitsGuide = {
     },
     {
       "heading": "How is basil used in food, fragrance and personal care?",
-      "text": "Fresh culinary basil can add flavour to sauces, salads, soups and Italian-inspired dishes. Basil essential oil can be considered by fragrance developers for herbal notes in perfumes, soaps and aromatherapy blends. Skincare and haircare formulators may evaluate it as a fragrance ingredient, subject to safety assessment, compatibility, applicable limits and the final product's intended use. A concentrated essential oil should not be treated as a culinary herb or added to food unless explicitly suitable for that purpose and used in accordance with applicable requirements."
+      "text": "Fresh basil adds flavour to sauces, salads and soups. Basil essential oil can be considered by fragrance developers for herbal notes in perfumes, soaps and aromatherapy blends. Skincare and haircare formulators may evaluate it as a fragrance ingredient, subject to safety assessment, compatibility, applicable limits and the final product's intended use. A concentrated essential oil should not be treated as a culinary herb or added to food unless explicitly suitable for that purpose and used in accordance with applicable requirements."
     },
     {
       "heading": "Basil oil, hydrosol, tea or fresh leaves: which should you choose?",
@@ -35,11 +35,11 @@ export const basilBenefitsGuide = {
     },
     {
       "heading": "How can Indian manufacturers buy basil in bulk?",
-      "text": "Start with the intended application: cosmetics, soap, fragrance, culinary supply or distribution. Request the exact botanical name, product form, sample size, required quantity and unit, packaging, desired specification and available documents such as a COA, SDS or GC-MS report, where relevant. Ask for batch details, storage conditions, MOQ, taxes, freight and delivery timing. A sample evaluation helps establish suitability before a larger commitment. VG Naturals Private Limited, based in Lucknow, Uttar Pradesh, accepts B2B enquiries from across India; stock, dispatch feasibility and commercial terms are confirmed for each order."
+      "text": "Start with the intended application: cosmetics, soap, fragrance, culinary supply or distribution. Request the exact botanical name, product form, sample size, required quantity and unit, packaging, desired specification and available documents such as a COA, SDS or GC-MS report, where relevant. Ask for batch details, storage conditions, MOQ, taxes, freight and delivery timing. Evaluate a sample before larger orders. VG Naturals Private Limited, based in Lucknow, Uttar Pradesh, accepts B2B enquiries from across India; stock, dispatch feasibility and commercial terms are confirmed for each order."
     },
     {
       "heading": "Where can I buy sweet basil products from VG Naturals?",
-      "text": "Explore Basil Essential Oil, Basil Hydrosol, Basil Tea Bags and Fresh Basil Leaves in our catalogue. Whether you are developing a new formulation, sourcing herbs for a kitchen or comparing ingredients for distribution, share your requirement and delivery PIN code with VG Naturals. Visit www.vgnaturals.com or call/WhatsApp +91 90442 10088 to discuss samples and bulk quotations. Pure • Natural • Organic Care."
+      "text": "Explore Basil Essential Oil, Basil Hydrosol, Basil Tea Bags and Fresh Basil Leaves in our catalogue. For formulation, culinary or distribution enquiries, share your requirement and delivery PIN code with VG Naturals. Visit www.vgnaturals.com or call/WhatsApp +91 90442 10088 to discuss samples and bulk quotations. Pure • Natural • Organic Care."
     }
   ],
   "links": [
