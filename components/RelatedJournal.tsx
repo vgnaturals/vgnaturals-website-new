@@ -16,7 +16,7 @@ export default function RelatedJournal({product,category,botanical,article,exclu
    <h2 className="mt-2">{featured?'Latest video and article':'Learn more: related articles & videos'}</h2>
    <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 mt-5">{posts.map(([slug,post])=><article className="card overflow-hidden" key={slug}>
       <Link href={'/blog/'+slug} className="block">
-        <img src={post.thumbnail||'/catalogue-assets/botanical-farm-field-landscape.jpg'} alt={post.thumbnailAlt||'VG Naturals botanical farm'} width={960} height={540} loading="lazy" decoding="async" className="w-full aspect-video object-cover"/>
+        <img src={post.thumbnail||'/catalogue-assets/botanical-farm-field-landscape.jpg'} alt={post.thumbnailAlt||'VG Naturals botanical farm'} width={960} height={540} loading="lazy" decoding="async" className={post.thumbnail?.startsWith("/journal/")?"w-full aspect-video object-contain bg-[#f1f4ed]":"w-full aspect-video object-cover"}/>
       </Link>
       <div className="p-5"><p className="eyebrow">{post.videoId?'Video + article':'Article'}</p><h3 className="text-xl mt-2"><Link href={'/blog/'+slug}>{post.title}</Link></h3>
       <p className="mt-3 text-sm leading-6">{post.summary}</p><Link className="inline-block mt-4 text-link" href={'/blog/'+slug}>Watch &amp; read the guide →</Link></div>
