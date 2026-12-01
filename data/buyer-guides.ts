@@ -1,7 +1,7 @@
 import { lemongrassBenefitsGuide } from './lemongrass-benefits-guide.ts';
 import { basilBenefitsGuide } from './basil-benefits-guide.ts';
 import { tulsiBenefitsGuide } from './tulsi-benefits-guide.ts';
-export type BuyerGuide={title:string;summary:string;sections:{heading:string;text:string}[];links:{href:string;label:string}[];updated?:string;published?:string;sources?:{href:string;label:string}[];videoId?:string;thumbnail?:string;thumbnailAlt?:string;botanicalTags?:string[];categoryTags?:string[];productTags?:string[]};
+export type BuyerGuide={title:string;summary:string;sections:{heading:string;text:string}[];links:{href:string;label:string}[];updated?:string;published?:string;sources?:{href:string;label:string}[];videoId?:string;thumbnail?:string;thumbnailAlt?:string;seoTitle?:string;seoDescription?:string;thumbnailWidth?:number;thumbnailHeight?:number;botanicalTags?:string[];categoryTags?:string[];productTags?:string[]};
 export const buyerGuides:Record<string,BuyerGuide>={
  'lemongrass-oil-benefits-uses-side-effects':lemongrassBenefitsGuide,
  'basil-uses-benefits':basilBenefitsGuide,
@@ -509,3 +509,123 @@ buyerGuides['herbal-tea-wholesale-cafes-hotels-retailers-india'] = {
  {href:'/bulk-supply',label:'Request a wholesale quotation'}
  ]
 };
+
+// December 2026 journal editorial artwork and metadata (shared across article and related cards).
+const journalArtwork: Record<string, Pick<BuyerGuide, "seoTitle" | "seoDescription" | "thumbnail" | "thumbnailAlt" | "thumbnailWidth" | "thumbnailHeight">> = {
+  "lemongrass-oil-benefits-uses-side-effects": {
+    "seoTitle": "Lemongrass Oil Benefits, Uses & Side Effects",
+    "seoDescription": "Explore lemongrass essential oil uses, potential benefits, safety precautions and side effects, with practical buying guidance from VG Naturals.",
+    "thumbnail": "/journal/2026-12/lemongrass-oil-benefits-uses-side-effects-vg-naturals.webp",
+    "thumbnailAlt": "Indian presenter with fresh lemongrass and an amber essential oil bottle — VG Naturals Botanical Journal.",
+    "thumbnailWidth": 480,
+    "thumbnailHeight": 853
+  },
+  "basil-uses-benefits": {
+    "seoTitle": "Basil Uses & Benefits: Sweet Basil & Essential Oil",
+    "seoDescription": "Learn about sweet basil (Ocimum basilicum), its uses, essential oil, safety considerations and buying guidance for botanical products in India.",
+    "thumbnail": "/journal/2026-12/basil-uses-benefits-vg-naturals.webp",
+    "thumbnailAlt": "Indian presenter with sweet basil leaves, a basket and essential oil — VG Naturals Botanical Journal.",
+    "thumbnailWidth": 480,
+    "thumbnailHeight": 853
+  },
+  "what-is-tulsi-benefits-uses": {
+    "seoTitle": "What Is Tulsi? Benefits, Uses, Types & Safety",
+    "seoDescription": "Explore holy basil (Tulsi), its botanical identity, traditional uses, potential benefits, safety considerations and botanical product buying guidance.",
+    "thumbnail": "/journal/2026-12/what-is-tulsi-benefits-uses-vg-naturals.webp",
+    "thumbnailAlt": "Indian presenter with holy basil leaves, herbal tea and essential oil — VG Naturals Botanical Journal.",
+    "thumbnailWidth": 480,
+    "thumbnailHeight": 853
+  },
+  "herbal-tea-wholesale-cafes-hotels-retailers-india": {
+    "seoTitle": "Herbal Tea Bags Wholesale for Cafés & Hotels in India",
+    "seoDescription": "Compare lemongrass, Tulsi and basil herbal tea packs for cafés, hotels, retailers and distributors. Learn what to confirm before a bulk quotation.",
+    "thumbnail": "/journal/2026-12/herbal-tea-wholesale-cafes-hotels-retailers-india-vg-naturals.webp",
+    "thumbnailAlt": "Indian presenter holding herbal tea beside tea bags and botanical ingredients — VG Naturals Botanical Journal.",
+    "thumbnailWidth": 480,
+    "thumbnailHeight": 852
+  },
+  "lemongrass-hydrosol-bulk-supply-cosmetic-formulators": {
+    "seoTitle": "Lemongrass Hydrosol Bulk Supply: Buyer Checklist",
+    "seoDescription": "Source lemongrass hydrosol for cosmetic formulation. Check botanical identity, preservation, batch information, sample evaluation, MOQ and delivery.",
+    "thumbnail": "/journal/2026-12/lemongrass-hydrosol-bulk-supply-cosmetic-formulators-vg-naturals.webp",
+    "thumbnailAlt": "Indian presenter with lemongrass, a hydrosol bottle and cosmetic buyer checklist — VG Naturals Botanical Journal.",
+    "thumbnailWidth": 480,
+    "thumbnailHeight": 853
+  },
+  "essential-oil-supplier-lucknow-bulk-buyers": {
+    "seoTitle": "Essential Oil Supplier in Lucknow: B2B Buying Guide",
+    "seoDescription": "Compare lemongrass, Tulsi and basil essential oils, sample evaluation, product specifications, bulk quotations and delivery enquiries across India.",
+    "thumbnail": "/journal/2026-12/essential-oil-supplier-lucknow-bulk-buyers-vg-naturals.webp",
+    "thumbnailAlt": "Indian presenter beside lemongrass, Tulsi and basil essential oil bottles — VG Naturals Botanical Journal.",
+    "thumbnailWidth": 480,
+    "thumbnailHeight": 853
+  },
+  "essential-oils-hydrosols-cosmetic-soap-manufacturers-india": {
+    "seoTitle": "Essential Oils & Hydrosols for Cosmetic & Soap Makers",
+    "seoDescription": "A sourcing guide for Indian cosmetic and soap manufacturers. Compare botanical oils, hydrosols, sample checks, specifications and bulk quotation terms.",
+    "thumbnail": "/journal/2026-12/essential-oils-hydrosols-cosmetic-soap-manufacturers-india-vg-naturals.webp",
+    "thumbnailAlt": "Indian presenter with essential oil, hydrosol, soap and cream formulation examples — VG Naturals Botanical Journal.",
+    "thumbnailWidth": 480,
+    "thumbnailHeight": 853
+  },
+  "fresh-basil-leaves-buying-storage-guide": {
+    "seoTitle": "Fresh Basil Leaves: Uses, Price & Bulk Buying in India",
+    "seoDescription": "Learn about fresh sweet basil leaves, culinary uses, storage, listed pack prices and bulk buying enquiries for restaurants and retailers in India.",
+    "thumbnail": "/journal/2026-12/fresh-basil-leaves-buying-storage-guide-vg-naturals.webp",
+    "thumbnailAlt": "Indian presenter holding fresh sweet basil beside a basket of leaves — VG Naturals Botanical Journal.",
+    "thumbnailWidth": 480,
+    "thumbnailHeight": 853
+  },
+  "fresh-tulsi-leaves-buying-guide": {
+    "seoTitle": "Fresh Tulsi Leaves: Online Buying, Price & Bulk Supply",
+    "seoDescription": "Explore fresh holy basil leaves, online availability, listed packs, bulk quotation requirements and delivery enquiries from VG Naturals in Lucknow.",
+    "thumbnail": "/journal/2026-12/fresh-tulsi-leaves-buying-guide-vg-naturals.webp",
+    "thumbnailAlt": "Indian presenter holding fresh holy basil beside a basket of Tulsi leaves — VG Naturals Botanical Journal.",
+    "thumbnailWidth": 480,
+    "thumbnailHeight": 852
+  },
+  "lemongrass-oil-hydrosol-tea-buying-guide": {
+    "seoTitle": "Lemongrass Oil, Hydrosol or Tea: Buying Guide",
+    "seoDescription": "Compare lemongrass essential oil, hydrosol and tea bags by product form, intended use, listed packs and bulk buying requirements in India.",
+    "thumbnail": "/journal/2026-12/lemongrass-oil-hydrosol-tea-buying-guide-vg-naturals.webp",
+    "thumbnailAlt": "Indian presenter with lemongrass essential oil, hydrosol and a cup of herbal tea — VG Naturals Botanical Journal.",
+    "thumbnailWidth": 480,
+    "thumbnailHeight": 853
+  },
+  "tulsi-vs-basil": {
+    "seoTitle": "Tulsi vs Basil: Botanical Names & Product Types",
+    "seoDescription": "Compare holy basil (Ocimum sanctum) and sweet basil (Ocimum basilicum), their botanical identities and oil, hydrosol, tea and fresh-leaf formats.",
+    "thumbnail": "/journal/2026-12/tulsi-vs-basil-vg-naturals.webp",
+    "thumbnailAlt": "Illustrated comparison of Tulsi and sweet basil plants and botanical product forms — VG Naturals Botanical Journal.",
+    "thumbnailWidth": 640,
+    "thumbnailHeight": 700
+  },
+  "tulsi-essential-oil-price-bulk-buying-guide": {
+    "seoTitle": "Tulsi Essential Oil Price & Bulk Buying Guide in India",
+    "seoDescription": "Compare Tulsi essential oil pack prices and bulk quotation requirements, including botanical identity, specifications, quantity, MOQ and freight.",
+    "thumbnail": "/journal/2026-12/tulsi-essential-oil-price-bulk-buying-guide-vg-naturals.webp",
+    "thumbnailAlt": "Indian presenter with holy basil and a Tulsi essential oil bottle — VG Naturals Botanical Journal.",
+    "thumbnailWidth": 640,
+    "thumbnailHeight": 700
+  },
+  "essential-oil-bulk-buying": {
+    "seoTitle": "Questions to Ask Before Buying Essential Oils in Bulk",
+    "seoDescription": "Prepare an essential oil bulk enquiry with botanical identity, extraction method, batch documents, packaging, MOQ, price and delivery requirements.",
+    "thumbnail": "/journal/2026-12/essential-oil-bulk-buying-vg-naturals.webp",
+    "thumbnailAlt": "Essential oil buyer checklist with an Indian presenter and botanical oil bottles — VG Naturals Botanical Journal.",
+    "thumbnailWidth": 640,
+    "thumbnailHeight": 640
+  },
+  "what-is-a-hydrosol": {
+    "seoTitle": "What Is a Hydrosol? Buying Guide for Formulators",
+    "seoDescription": "Understand hydrosols and compare botanical identity, preservation status, pH, available quality documents, packaging and formulation requirements.",
+    "thumbnail": "/journal/2026-12/what-is-a-hydrosol-vg-naturals.webp",
+    "thumbnailAlt": "Hydrosol buying guide with an Indian presenter and lemongrass, Tulsi and basil hydrosol bottles — VG Naturals Botanical Journal.",
+    "thumbnailWidth": 640,
+    "thumbnailHeight": 640
+  }
+};
+for (const [slug, artwork] of Object.entries(journalArtwork)) {
+ if (!buyerGuides[slug]) throw new Error(`Unknown journal article: ${slug}`);
+ Object.assign(buyerGuides[slug], artwork);
+}

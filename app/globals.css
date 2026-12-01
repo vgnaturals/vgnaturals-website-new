@@ -111,3 +111,7 @@ section[aria-labelledby="buyer-answers"] .card p{font-size:15px;color:#53604e}
 
 /* Independent sourcing and map targets, with touch-friendly locality rows. */
 .city-card{gap:10px}.city-main-link{padding:3px 1px}.city-pin{width:100%;align-self:stretch;gap:8px;padding:9px 10px;min-height:58px;box-sizing:border-box;align-items:center;text-decoration:none}.city-pin>svg{flex-shrink:0}.city-pin-text{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1}.city-place{font-size:.78rem;line-height:1.35;font-weight:700;overflow-wrap:anywhere}.city-pin-code{font-size:.65rem;font-weight:500;line-height:1.35;color:#4d6253}.city-map-arrow{margin-left:auto}.city-pin:hover{border-color:#7d9b70;background:#e9f0df}.city-pin:hover .city-place{text-decoration:underline}@media(max-width:500px){.city-pin{padding:8px 6px;gap:5px}.city-pin>svg{width:14px}.city-place{font-size:.73rem}.city-pin-code{font-size:.62rem}.city-map-arrow{display:none}}
+
+/* Botanical Journal only: preserve full artwork and reserve responsive space. */
+.journal-grid .editorial-card>img.journal-artwork{width:100%;height:clamp(280px,36vw,440px);padding:0;object-fit:contain;background:#f1f4ed}
+@media(max-width:650px){.journal-grid .editorial-card>img.journal-artwork{height:clamp(360px,125vw,540px)}}
