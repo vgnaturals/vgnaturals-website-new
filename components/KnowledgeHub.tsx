@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import type {ReactNode} from 'react';
 import {buyerGuides} from '@/data/buyer-guides';
 
 type HubContent = {heading:string; subtitle:string; intro:string; question:string; answer:string; slugs:string[]; links:[string,string][]};
@@ -204,8 +205,8 @@ export const knowledgeHubContent: Record<string,HubContent> = {
   }
 };
 
-type CardProps={slugs:string[]; heading?:string; subtitle?:string; intro?:string; question?:string; answer?:string; links?:[string,string][]; embedded?:boolean; id?:string};
-export function KnowledgeCards({slugs,heading='Knowledge Hub',subtitle='Related botanical reading',intro,question,answer,links=[],embedded=false,id='knowledge-hub'}:CardProps){
+type CardProps={slugs:string[]; heading?:string; subtitle?:string; intro?:string; question?:string; answer?:string; links?:[string,string][]; embedded?:boolean; id?:string; extraLinks?:ReactNode};
+export function KnowledgeCards({slugs,heading='Knowledge Hub',subtitle='Related botanical reading',intro,question,answer,links=[],embedded=false,id='knowledge-hub',extraLinks}:CardProps){
  const articles=[...new Set(slugs)].flatMap(slug=>buyerGuides[slug]?[{slug,post:buyerGuides[slug]}]:[]);
  if(!articles.length)return null;
  return <section id={id} aria-labelledby={id+'-heading'} data-knowledge-hub="true" className={embedded?'my-12':'section container'}>
@@ -225,11 +226,11 @@ export function KnowledgeCards({slugs,heading='Knowledge Hub',subtitle='Related 
      </Link>
     </article>)}
    </div>
-   {!!links.length&&<nav aria-label="More knowledge resources" className="mt-5 flex flex-wrap gap-x-5 gap-y-3">{links.map(([label,href])=><Link key={href} href={href} className="text-sm font-medium underline text-[#214b36]">{label} <span aria-hidden="true">→</span></Link>)}</nav>}
+   {(!!links.length||extraLinks)&&<nav aria-label="More knowledge resources" className="mt-5 flex flex-wrap gap-x-5 gap-y-3">{links.map(([label,href])=><Link key={href} href={href} className="text-sm font-medium underline text-[#214b36]">{label} <span aria-hidden="true">→</span></Link>)}{extraLinks}</nav>}
   </div>
  </section>;
 }
-export default function KnowledgeHub({page,embedded=false}:{page:keyof typeof knowledgeHubContent;embedded?:boolean}){
+export default function KnowledgeHub({page,embedded=false,extraLinks}:{page:keyof typeof knowledgeHubContent;embedded?:boolean;extraLinks?:ReactNode}){
  const content=knowledgeHubContent[page];if(!content)return null;
- return <KnowledgeCards {...content} embedded={embedded}/>;
+ return <KnowledgeCards {...content} embedded={embedded} extraLinks={extraLinks}/>;
 }
