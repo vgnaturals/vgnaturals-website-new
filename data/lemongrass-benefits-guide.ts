@@ -113,8 +113,8 @@ export const lemongrassBenefitsGuide = {
   "published": "2026-12-01",
   "updated": "2026-12-01",
   "videoId": "lNTM05nQElQ",
-  "thumbnail": "/catalogue-assets/lemongrass-essential-oil-bottles.jpg",
-  "thumbnailAlt": "VG Naturals lemongrass essential oil product photograph",
+  "thumbnail": "/journal/lemongrass-oil-benefits.webp",
+  "thumbnailAlt": "VG Naturals Lemongrass Health Benefits, Uses and Side Effects video cover",
   "botanicalTags": [
     "lemongrass"
   ],
