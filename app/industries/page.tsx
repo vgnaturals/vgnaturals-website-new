@@ -1,3 +1,4 @@
+import KnowledgeHub from '@/components/KnowledgeHub';
 import type {Metadata} from 'next';
 export const metadata:Metadata={"title": "Essential Oil & Hydrosol Supply for Indian Industries", "description": "VG Naturals welcomes sourcing enquiries from cosmetic, fragrance, soap and other manufacturers. Explore oils, hydrosols and agricultural materials from Lucknow.", "alternates": {"canonical": "/industries"}};
 import Link from 'next/link';import PageHero from '@/components/PageHero';import QuoteStrip from '@/components/QuoteStrip';
@@ -26,4 +27,4 @@ export default function Industries(){return <><PageHero eyebrow="Industries" tit
  <p className="mt-4 max-w-3xl leading-7">From a single sample to a recurring manufacturing requirement, choose the product and botanical identity first. Delivery feasibility and commercial conditions depend on your destination and the material offered.</p>
  <div className="grid md:grid-cols-3 gap-5 mt-6">{indiaBuyerQuestions.map(([question,answer])=><article key={question} className="card p-6"><h3 className="text-xl">{question}</h3><p className="mt-3 leading-7">{answer}</p></article>)}</div>
  <Link className="btn mt-6" href="/bulk-supply">Send an India-wide B2B sourcing enquiry</Link>
-</section><QuoteStrip/></>}
+</section><KnowledgeHub page="industries"/><QuoteStrip/></>}

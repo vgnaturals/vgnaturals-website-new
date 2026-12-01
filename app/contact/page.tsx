@@ -1,3 +1,4 @@
+import KnowledgeHub from '@/components/KnowledgeHub';
 import type {Metadata} from 'next';
 import Link from 'next/link';
 import PageHero from '@/components/PageHero';
@@ -60,5 +61,5 @@ export default function Contact(){
       </section>
     </section>
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema).replace(/</g,'\\u003c')}}/>
-  </>;
+  <KnowledgeHub page="contact"/></>;
 }

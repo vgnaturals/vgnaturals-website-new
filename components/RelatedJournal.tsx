@@ -1,25 +1,18 @@
-import Link from 'next/link';
-import { buyerGuides } from '@/data/buyer-guides';
-
+import {buyerGuides} from '@/data/buyer-guides';
+import {KnowledgeCards} from '@/components/KnowledgeHub';
 type Props = { product?: string; category?: string; botanical?: string; article?: string; exclude?: string; featured?: boolean };
 export default function RelatedJournal({product,category,botanical,article,exclude,featured}:Props) {
- const posts=Object.entries(buyerGuides).filter(([slug,post])=>slug!==exclude && (
+ const matches=Object.entries(buyerGuides).filter(([slug,post])=>slug!==exclude && (
    (featured && !!post.videoId) ||
    (product && post.productTags?.includes(product)) ||
    (category && post.categoryTags?.includes(category)) ||
    (botanical && post.botanicalTags?.includes(botanical)) ||
    (article && post.links.some(link=>link.href==='/blog/'+article))
- )).sort((a,b)=>(b[1].updated||'').localeCompare(a[1].updated||'')).slice(0,3);
- if(!posts.length)return null;
- return <section className="mt-10 mb-8" aria-label={featured?'Featured Botanical Journal videos':'Related Botanical Journal articles and videos'}>
-   <p className="eyebrow">VG Naturals Botanical Journal</p>
-   <h2 className="mt-2">{featured?'Latest video and article':'Learn more: related articles & videos'}</h2>
-   <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 mt-5">{posts.map(([slug,post])=><article className="card overflow-hidden" key={slug}>
-      <Link href={'/blog/'+slug} className="block">
-        <img src={post.thumbnail||'/catalogue-assets/botanical-farm-field-landscape.jpg'} alt={post.thumbnailAlt||'VG Naturals botanical farm'} width={post.thumbnailWidth||960} height={post.thumbnailHeight||540} loading="lazy" decoding="async" className={post.thumbnail?.startsWith("/journal/")?"w-full aspect-[4/5] object-contain bg-[#f1f4ed]":"w-full aspect-video object-cover"}/>
-      </Link>
-      <div className="p-5"><p className="eyebrow">{post.videoId?'Video + article':'Article'}</p><h3 className="text-xl mt-2"><Link href={'/blog/'+slug}>{post.title}</Link></h3>
-      <p className="mt-3 text-sm leading-6">{post.summary}</p><Link className="inline-block mt-4 text-link" href={'/blog/'+slug}>Watch &amp; read the guide →</Link></div>
-   </article>)}</div>
- </section>;
+ )).sort((a,b)=>(b[1].updated||'').localeCompare(a[1].updated||'')).map(([slug])=>slug);
+ // Where a dedicated crop guide does not yet exist, show clearly labelled general sourcing guidance.
+ const context=product||category||botanical;
+ const fallback=context?.includes('hydrosol')?['what-is-a-hydrosol','lemongrass-hydrosol-bulk-supply-cosmetic-formulators','essential-oil-bulk-buying']:context?.includes('tea')?['herbal-tea-wholesale-cafes-hotels-retailers-india','lemongrass-oil-hydrosol-tea-buying-guide']:['essential-oil-bulk-buying','essential-oil-supplier-lucknow-bulk-buyers','what-is-a-hydrosol'];
+ const selected=(matches.length?matches:context?fallback:[]).filter(slug=>slug!==exclude).slice(0,3);
+ if(!selected.length)return null;
+ return <KnowledgeCards slugs={selected} embedded id={featured?'featured-journal':'related-knowledge-hub'} heading={featured?'Latest Botanical Journal articles':'Knowledge Hub'} subtitle={featured?'Watch and read the latest guides':matches.length?'Relevant reading for this page':'General botanical sourcing guidance'} intro={context&&!matches.length?'These general buying guides explain product identity, evaluation and purchasing questions; they do not establish specifications or availability for this particular crop or item.':undefined}/>;
 }

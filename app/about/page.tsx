@@ -1,3 +1,4 @@
+import KnowledgeHub from '@/components/KnowledgeHub';
 import Link from 'next/link';
 import PageHero from '@/components/PageHero';
 import QuoteStrip from '@/components/QuoteStrip';
@@ -35,5 +36,5 @@ export default function About() {
         </figure>)}
       </div>
     </section>
-  </section><QuoteStrip/></>;
+  </section><KnowledgeHub page="about"/><QuoteStrip/></>;
 }

@@ -1,3 +1,4 @@
+import KnowledgeHub from '@/components/KnowledgeHub';
 import type {Metadata} from 'next';
 export const metadata:Metadata={"title": "Essential Oils, Hydrosols & Farm Products India", "description": "Browse VG Naturals pack prices for lemongrass, tulsi, basil, chamomile and vetiver oils, hydrosols and flowers. Request bulk sourcing from Lucknow.", "alternates": {"canonical": "/products"}};
 import Link from 'next/link';
@@ -21,5 +22,5 @@ export default async function Products({searchParams}:{searchParams:Promise<{sea
 <Link className="underline text-green-900 font-semibold" href="/products/chamomile-hydrosol">Chamomile Hydrosol</Link>
 <Link className="underline text-green-900 font-semibold" href="/products/chamomile-flowers">Chamomile Flowers</Link>
 <Link className="underline text-green-900 font-semibold" href="/products/vetiver-oil">Vetiver (Khus) Essential Oil</Link>
-<Link className="underline text-green-900 font-semibold" href="/products/vetiver-hydrosol">Vetiver (Khus) Hydrosol</Link></div><div className="mt-5 flex flex-wrap gap-3"><Link className="btn" href="/botanicals/chamomile">Chamomile range</Link><Link className="btn btn-outline" href="/botanicals/vetiver">Vetiver range</Link><Link className="btn btn-outline" href="/contract-farming">Explore Contract Farming</Link></div></div></section><QuoteStrip/><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema).replace(/</g,'\\u003c')}}/></>;
+<Link className="underline text-green-900 font-semibold" href="/products/vetiver-hydrosol">Vetiver (Khus) Hydrosol</Link></div><div className="mt-5 flex flex-wrap gap-3"><Link className="btn" href="/botanicals/chamomile">Chamomile range</Link><Link className="btn btn-outline" href="/botanicals/vetiver">Vetiver range</Link><Link className="btn btn-outline" href="/contract-farming">Explore Contract Farming</Link></div></div></section><KnowledgeHub page="products"/><QuoteStrip/><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema).replace(/</g,'\\u003c')}}/></>;
 }
