@@ -1,6 +1,6 @@
 import type { BuyerGuide } from './buyer-guides';
 
-// Use the existing flower illustration in preview until the supplied editorial WebP is uploaded.
+// Editorial thumbnail supplied for the Chamomile journal article.
 export const chamomileBenefitsGuide: BuyerGuide = {
   "title": "Chamomile Uses, Benefits & Safety Precautions",
   "summary": "Explore German chamomile, its traditional uses, potential benefits, essential oil safety, tea questions and practical B2B sourcing guidance for India.",
@@ -9,8 +9,10 @@ export const chamomileBenefitsGuide: BuyerGuide = {
   "published": "2026-12-02",
   "updated": "2026-12-02",
   "videoId": "FVe--6gQIVk",
-  "thumbnail": "/images/products/chamomile-flowers-vg-naturals.webp",
-  "thumbnailAlt": "VG Naturals chamomile flowers product illustration",
+  "thumbnail": "/journal/2026-12/chamomile-uses-benefits-safety-vg-naturals.webp",
+  "thumbnailWidth": 640,
+  "thumbnailHeight": 1137,
+  "thumbnailAlt": "Chamomile uses, benefits and safety precautions: Indian presenter, flowers, herbal tea and essential oil — VG Naturals Botanical Journal",
   "botanicalTags": [
     "chamomile"
   ],
