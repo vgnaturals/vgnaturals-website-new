@@ -124,7 +124,7 @@ section[aria-labelledby="buyer-answers"] .card p{font-size:15px;color:#53604e}
 .journal-carousel-actions button{display:grid;place-items:center;width:44px;height:44px;border:1px solid #c9d8c3;background:white;color:#214b36;border-radius:50%;cursor:pointer}
 .journal-carousel-actions button:hover:not(:disabled){background:#e8eee1;border-color:#214b36}
 .journal-carousel-actions button:disabled{opacity:.4;cursor:default}
-.journal-carousel-track{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 32px)/3);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-inline:contain;scrollbar-width:thin;scrollbar-color:#a7b7a0 #e8eee3;padding:4px 2px 12px;align-items:stretch}
+.journal-carousel-track{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 32px)/3);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:2px;overscroll-behavior-inline:contain;scrollbar-width:thin;scrollbar-color:#a7b7a0 #e8eee3;padding:4px 2px 12px;align-items:stretch}
 .journal-carousel-card{scroll-snap-align:start;min-width:0;display:flex;flex-direction:column;height:100%}
 .journal-carousel-card>a{width:100%;flex:1}
 .journal-carousel-artwork{width:100%;height:clamp(210px,24vw,280px)}
@@ -134,3 +134,5 @@ section[aria-labelledby="buyer-answers"] .card p{font-size:15px;color:#53604e}
 @media(max-width:1000px){.journal-carousel-track{grid-auto-columns:calc((100% - 16px)/2)}}
 @media(max-width:600px){.journal-carousel-track{grid-auto-columns:86%;gap:12px}.journal-carousel-artwork{height:clamp(220px,76vw,310px)}.journal-carousel-hint{display:none}}
 @media(prefers-reduced-motion:reduce){.journal-carousel-track{scroll-behavior:auto}}
+
+.journal-carousel[data-article-count="1"] .journal-carousel-track{grid-auto-columns:min(100%,420px);scroll-snap-type:none}
