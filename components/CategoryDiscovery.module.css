@@ -1,0 +1,33 @@
+.section{background:#f5f6ef;border-top:1px solid #e1e7dd}
+.group{padding:20px 0 28px;border-bottom:1px solid #dfe6d8;min-width:0}
+.heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.heading h3{font-size:clamp(1.3rem,2vw,1.8rem);color:var(--green)}
+.view{font-size:.85rem;font-weight:700;text-decoration:underline;color:var(--green)}
+.slider{position:relative;min-width:0}
+.controls{display:flex;justify-content:flex-end;gap:8px;margin:8px 0}
+.controls button{display:grid;place-items:center;background:white;border:1px solid #cbd4c5;border-radius:50%;width:42px;height:42px;color:var(--green)}
+.controls button:hover{background:#e7ede1}
+.track{display:grid;grid-auto-flow:column;gap:14px;overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x mandatory;padding:4px 2px 12px;scroll-padding-inline:2px}
+.products{grid-auto-columns:calc((100% - 42px)/4)}
+.cities{grid-auto-columns:calc((100% - 56px)/5)}
+.slide,.city{scroll-snap-align:start;min-width:0}
+.slide{display:flex}
+.slide :global(.shop-card){width:100%}
+.slide :global(.shop-card .product-photo){height:190px}
+.slide :global(.shop-card-body){display:flex;flex-direction:column;flex:1}
+.slide :global(.btn){font-size:.85rem;padding:10px 8px;min-height:44px}
+.locationHeading{margin-top:18px}
+.locationHeading h4{font-size:1.1rem;font-weight:700;color:var(--green)}
+.locationHeading p{font-size:.82rem;color:#53604e;margin-top:4px}
+.city{display:flex;flex-direction:column;border:1px solid #dfe6d8;background:white;border-radius:10px;overflow:hidden}
+.cityLink{display:flex;flex-direction:column;gap:6px;padding:14px;flex:1;color:var(--green)}
+.cityLink strong{font-size:.95rem;line-height:1.35}
+.cityLink span{font-size:.75rem}
+.state{color:#75602e}
+.pin{display:flex;align-items:center;gap:8px;padding:10px 12px;border-top:1px solid #dfe6d8;background:#f1f4eb;font-size:.78rem;color:var(--green);min-height:44px}
+.pin span{flex:1}
+.pin svg{flex-shrink:0}
+.track:focus-visible,.controls button:focus-visible,.view:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.cityLink:focus-visible,.pin:focus-visible{outline:2px solid var(--green);outline-offset:-3px}
+@media(max-width:1000px){.products{grid-auto-columns:calc((100% - 28px)/3)}.cities{grid-auto-columns:calc((100% - 28px)/3)}}
+@media(max-width:700px){.products{grid-auto-columns:clamp(210px,72%,275px)}.cities{grid-auto-columns:clamp(155px,48%,210px)}.slide :global(.shop-card .product-photo){height:165px}.group{padding:16px 0 24px}}
