@@ -1,4 +1,4 @@
-import RelatedJournal from '@/components/RelatedJournal';
+import {KnowledgeCards} from '@/components/KnowledgeHub';
 import type {Metadata} from 'next';
 import Link from 'next/link';
 import PageHero from '@/components/PageHero';
@@ -34,7 +34,6 @@ export default function Blog(){
  return <><PageHero eyebrow="Botanical science · Manufacturer & buyer resources" title="Botanical Journal" description="Straight answers for cosmetic manufacturers, soap makers, formulators, distributors, restaurants and bulk buyers in India. Compare the product you actually need before sending an enquiry."/>
  <section className="section container">
   <nav aria-label="Breadcrumb" className="text-sm mb-7"><Link href="/">Home</Link> / <span>Botanical Journal</span></nav>
-  <RelatedJournal featured/>
   <div className="card p-6 sm:p-10">
    <p className="eyebrow">Start here</p>
    <h2 className="mt-3">How to source botanical ingredients from VG Naturals</h2>
@@ -56,7 +55,7 @@ export default function Blog(){
    </tbody></table></div>
   </div>
   <div className="mt-12" aria-labelledby="buyer-questions"><h2 id="buyer-questions">Quick answers for Indian botanical buyers</h2><div className="grid gap-5 md:grid-cols-3 mt-6">{quickAnswers.map(item=><section className="card p-6" key={item.question}><h3 className="text-xl">{item.question}</h3><p className="mt-3 leading-7">{item.answer}</p></section>)}</div><p className="mt-5">Need local pickup or a supply enquiry? <Link href="/contact" className="underline">See the VG Naturals Lucknow address, map and contact details</Link>. If you are based elsewhere in India, send the delivery PIN code so availability and freight can be checked.</p></div>
-  <div className="mt-12"><p className="eyebrow">The botanical journal</p><h2 className="mt-2">Explore all {articles.length} articles and buyer guides</h2><div className="editorial-grid journal-grid mt-6">{articles.map(([slug,post])=><Link href={'/blog/'+slug} key={slug} className="editorial-card"><img src={post.thumbnail||(slug.includes('tulsi')?'/catalogue-assets/tulsi-essential-oil-ocimum-sanctum.jpg':slug.includes('lemongrass')?'/catalogue-assets/lemongrass-hydrosol-spray-bottle.png':'/catalogue-assets/botanical-farm-field-landscape.jpg')} alt={post.thumbnailAlt||(slug.includes('tulsi')?'VG Naturals Tulsi product photograph':slug.includes('lemongrass')?'VG Naturals Lemongrass hydrosol product photograph':'VG Naturals botanical farm photograph')} width={post.thumbnailWidth} height={post.thumbnailHeight} loading="lazy" decoding="async" className={post.thumbnail?.startsWith("/journal/")?"journal-artwork":undefined} style={post.thumbnail?.startsWith("/journal/")?{objectFit:"contain",backgroundColor:"#f1f4ed"}:undefined}/><div><p className="eyebrow">{post.videoId?"Video + article":"B2B & product guidance"}</p><h3>{post.title}</h3><p>{post.summary}</p>{post.updated&&<p className="mt-3 text-sm">Updated <time dateTime={post.updated}>{new Date(post.updated+'T00:00:00Z').toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})}</time></p>}<span className="text-link">{post.videoId?"Watch & read →":"Read guide →"}</span></div></Link>)}</div></div>
+  <KnowledgeCards slugs={articles.map(([slug])=>slug)} heading="Knowledge Hub" subtitle="Explore all botanical articles and buyer guides" embedded id="journal-library" showJournalLink={false}/>
  </section>
  <QuoteStrip/>
  <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema).replace(/</g,'\\u003c')}}/>
