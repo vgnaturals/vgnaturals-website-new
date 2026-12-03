@@ -1,9 +1,11 @@
+import { winterTeaComparisonGuide } from './winter-tea-comparison-guide.ts';
 import { chamomileBenefitsGuide } from './chamomile-benefits-guide.ts';
 import { lemongrassBenefitsGuide } from './lemongrass-benefits-guide.ts';
 import { basilBenefitsGuide } from './basil-benefits-guide.ts';
 import { tulsiBenefitsGuide } from './tulsi-benefits-guide.ts';
 export type BuyerGuide={title:string;summary:string;sections:{heading:string;text:string}[];links:{href:string;label:string}[];updated?:string;published?:string;sources?:{href:string;label:string}[];videoId?:string;thumbnail?:string;thumbnailAlt?:string;seoTitle?:string;seoDescription?:string;thumbnailWidth?:number;thumbnailHeight?:number;botanicalTags?:string[];categoryTags?:string[];productTags?:string[]};
 export const buyerGuides:Record<string,BuyerGuide>={
+ 'lemongrass-tea-vs-tulsi-tea-winter':winterTeaComparisonGuide,
  'chamomile-uses-benefits-safety':chamomileBenefitsGuide,
  'lemongrass-oil-benefits-uses-side-effects':lemongrassBenefitsGuide,
  'basil-uses-benefits':basilBenefitsGuide,

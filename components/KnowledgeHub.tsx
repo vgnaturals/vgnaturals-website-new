@@ -11,6 +11,7 @@ export const knowledgeHubContent: Record<string,HubContent> = {
     "question": "What is the difference between essential oils, hydrosols and herbal teas?",
     "answer": "Essential oils are concentrated aromatic extracts; hydrosols are water-based aromatic distillates. Herbal teas are separate products prepared as beverages according to their labels. Choose the form that matches your intended use; essential oils and hydrosols are not automatically suitable for drinking.",
     "slugs": [
+      "lemongrass-tea-vs-tulsi-tea-winter",
       "chamomile-uses-benefits-safety",
       "lemongrass-oil-benefits-uses-side-effects",
       "what-is-tulsi-benefits-uses",
