@@ -1,3 +1,5 @@
+import {KnowledgeCards} from '@/components/KnowledgeHub';
+import {allJournalSlugs} from '@/data/journal-relevance';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import PageHero from '@/components/PageHero';
@@ -96,6 +98,7 @@ export default function SourcingGuide() {
         <div className="mt-5 flex flex-wrap gap-4"><a className="btn" href="tel:+919044210088">Call +91 90442 10088</a><Link className="btn" href="/contact">Contact and directions</Link><a className="underline self-center" href="mailto:vgnaturalspvtltd@gmail.com">vgnaturalspvtltd@gmail.com</a></div>
       </section>
       <p className="mt-8 leading-7">More product guidance: <Link className="underline" href="/blog/tulsi-vs-basil">Tulsi and Basil identities</Link> · <Link className="underline" href="/blog/essential-oil-bulk-buying">Essential oil buying checklist</Link> · <Link className="underline" href="/blog/what-is-a-hydrosol">Hydrosol sourcing guide</Link>.</p>
+      <KnowledgeCards slugs={allJournalSlugs()} embedded id="sourcing-knowledge-hub" subtitle="Botanical ingredient sourcing and buyer guides"/>
     </article>
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema).replace(/</g,'\\u003c')}}/>
   </>;
