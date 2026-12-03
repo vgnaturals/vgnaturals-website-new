@@ -1,6 +1,6 @@
 import type { BuyerGuide } from './buyer-guides';
 
-// Draft preview artwork is temporary. Replace with the supplied optimized editorial WebP before production.
+// Supplied editorial thumbnail, optimized to WebP.
 export const winterTeaComparisonGuide: BuyerGuide = {
   "title": "Lemongrass Tea vs Tulsi Tea: Which Is Better in Winter?",
   "summary": "Compare lemongrass and tulsi herbal teas for winter by flavour, brewing, caffeine, traditional uses, safety and practical buying questions for Indian households and businesses.",
@@ -9,8 +9,10 @@ export const winterTeaComparisonGuide: BuyerGuide = {
   "published": "2026-12-03",
   "updated": "2026-12-03",
   "videoId": "ijZe_TJvXXs",
-  "thumbnail": "/journal/2026-12/herbal-tea-wholesale-cafes-hotels-retailers-india-vg-naturals.webp",
-  "thumbnailAlt": "Illustrative herbal tea editorial artwork featuring an Indian presenter, tea and botanical ingredients",
+  "thumbnail": "/journal/2026-12/lemongrass-vs-tulsi-tea-winter-vg-naturals.webp",
+  "thumbnailWidth": 640,
+  "thumbnailHeight": 1137,
+  "thumbnailAlt": "Lemongrass tea vs tulsi tea in winter: Indian presenter with two steaming herbal tea cups, VG Naturals Botanical Journal",
   "botanicalTags": [
     "lemongrass",
     "tulsi"
