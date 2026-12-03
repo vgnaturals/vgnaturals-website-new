@@ -222,7 +222,7 @@ export function KnowledgeCards({slugs,heading='Knowledge Hub',subtitle='Related 
    {question&&answer&&<div className="mt-6 rounded-xl border border-[#dce5d6] bg-white p-4 sm:p-5"><h3 className="text-lg text-[#214b36]">{question}</h3><p className="mt-2 text-sm leading-7 text-[#44543d]">{answer}</p></div>}
    <JournalCarousel id={id+'-track'} count={articles.length}>
     {articles.map(({slug,post})=><article key={slug} data-journal-slug={slug} className="journal-carousel-card card min-w-0 overflow-hidden bg-white">
-     <Link href={'/blog/'+slug} className="flex h-full min-w-0 flex-col group focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-800">
+     <Link href={'/blog/'+slug} prefetch={false} className="flex h-full min-w-0 flex-col group focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-800">
       <div className="journal-carousel-artwork bg-[#edf1e7] overflow-hidden flex items-center justify-center">
        <img src={post.thumbnail||'/catalogue-assets/botanical-farm-field-landscape.jpg'} alt={post.thumbnailAlt||post.title} width={post.thumbnailWidth||960} height={post.thumbnailHeight||540} loading="lazy" decoding="async" className="w-full h-full object-contain"/>
       </div>
