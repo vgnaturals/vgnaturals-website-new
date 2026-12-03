@@ -77,6 +77,7 @@ section[aria-labelledby="buyer-answers"] .card p{font-size:15px;color:#53604e}
 }
 @media(max-width:1000px){.hero-grid{gap:32px}.hero-image{max-width:380px}}
 @media(max-width:800px){
+ .site-header{position:static;top:auto}
  .hero-grid{padding-top:26px;padding-bottom:36px;gap:30px}
  .hero-copy{padding-top:10px}.hero-copy h1{max-width:640px}
  .hero-image{max-width:340px;padding:10px;border-radius:110px 110px 18px 18px}
