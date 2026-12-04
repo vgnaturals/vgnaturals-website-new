@@ -9,10 +9,10 @@ export const lemongrassPurityGuide: BuyerGuide = {
   "published": "2026-12-04",
   "updated": "2026-12-04",
   "videoId": "Xl8dYlNaWFw",
-  "thumbnail": "/journal/2026-12/lemongrass-oil-benefits-uses-side-effects-vg-naturals.webp",
-  "thumbnailWidth": 480,
-  "thumbnailHeight": 853,
-  "thumbnailAlt": "Editorial illustration of an Indian presenter with lemongrass and an amber essential oil bottle",
+  "thumbnail": "/catalogue-assets/lemongrass-essential-oil-bottles.jpg",
+  "thumbnailWidth": 1145,
+  "thumbnailHeight": 1374,
+  "thumbnailAlt": "Lemongrass essential oil bottles — VG Naturals catalogue artwork",
   "botanicalTags": [
     "lemongrass"
   ],
