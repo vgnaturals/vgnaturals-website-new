@@ -1,6 +1,6 @@
 import type { BuyerGuide } from './buyer-guides';
 
-// Existing editorial artwork until supplied image is transferable.
+// Supplied editorial thumbnail, optimized to WebP.
 export const lemongrassPurityGuide: BuyerGuide = {
   "title": "How to Identify Pure Lemongrass Essential Oil? A Scientific Buying Guide",
   "summary": "Check botanical identity, extraction, batch traceability and GC-MS analysis before buying lemongrass essential oil. Smell alone cannot prove purity.",
@@ -9,10 +9,10 @@ export const lemongrassPurityGuide: BuyerGuide = {
   "published": "2026-12-04",
   "updated": "2026-12-04",
   "videoId": "Xl8dYlNaWFw",
-  "thumbnail": "/catalogue-assets/lemongrass-essential-oil-bottles.jpg",
-  "thumbnailWidth": 1145,
-  "thumbnailHeight": 1374,
-  "thumbnailAlt": "Lemongrass essential oil bottles — VG Naturals catalogue artwork",
+  "thumbnail": "/journal/2026-12/how-to-identify-pure-lemongrass-essential-oil.webp",
+  "thumbnailWidth": 1005,
+  "thumbnailHeight": 1100,
+  "thumbnailAlt": "How to identify pure lemongrass essential oil: botanical name, GC-MS report and smell alone is not proof — VG Naturals Botanical Journal",
   "botanicalTags": [
     "lemongrass"
   ],
