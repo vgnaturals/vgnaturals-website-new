@@ -73,7 +73,7 @@ test('sitewide footer makes important botanical products crawlable from every pa
   const links=[...footer.matchAll(/\['(\/products\/[^']+)','[^']+'\]/g)].map(m=>m[1]);
   assert.equal(links.length,15);
   for (const slug of ['german-chamomile-oil','chamomile-hydrosol','chamomile-flowers','vetiver-oil','vetiver-hydrosol']) assert.ok(links.includes('/products/'+slug));
-  assert.ok(footer.includes('https://maps.app.goo.gl/DKijZJYgtTrcKpzG9'));
+  assert.ok(footer.includes('https://www.google.com/maps/search/?api=1&query=VG+Naturals+Pvt+Ltd&query_place_id=ChIJQ63pSTj7mzkRzd9kZjtB4Ic'));
   assert.ok(footer.includes('https://wa.me/919044210088'));
   assert.ok(footer.includes('tel:+919044210088'));
   assert.equal(new Set(links).size,links.length);

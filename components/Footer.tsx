@@ -5,7 +5,7 @@ import {cities,pinMap} from '@/data/cities';
 const explore = [['/products','All products'],['/categories','Categories'],['/botanicals/chamomile','Chamomile range'],['/botanicals/vetiver','Vetiver range'],['/about','About us'],['/blog','Botanical Journal']];
 const business = [['/bulk-supply','Bulk supply'],['/contract-farming','Contract farming'],['/industries','Industries'],['/catalogue','Catalogue'],['/coming-soon','Coming soon'],['/contact','Contact us']];
 const policies = [['/privacy-policy','Privacy'],['/terms-and-conditions','Terms'],['/shipping-policy','Shipping'],['/refund-policy','Refunds'],['/cancellation-policy','Cancellation']];
-const mapsUrl = 'https://maps.app.goo.gl/DKijZJYgtTrcKpzG9';
+const mapsUrl = 'https://www.google.com/maps/search/?api=1&query=VG+Naturals+Pvt+Ltd&query_place_id=ChIJQ63pSTj7mzkRzd9kZjtB4Ic';
 const whatsapp = 'https://wa.me/919044210088?text='+encodeURIComponent('Hello VG Naturals, I would like to discuss a product requirement.');
 const discover = [
  ['/products/lemongrass-essential-oil','Lemongrass Essential Oil'],
