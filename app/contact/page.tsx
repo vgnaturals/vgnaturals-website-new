@@ -11,7 +11,7 @@ export const metadata:Metadata={
 };
 
 const businessAddress='1248 Royal City Phase 2, Aurangabad Jagir, B R A University, Lucknow – 226025, Uttar Pradesh, India';
-const mapsUrl='https://maps.app.goo.gl/DKijZJYgtTrcKpzG9';
+const mapsUrl='https://www.google.com/maps/search/?api=1&query=VG+Naturals+Pvt+Ltd&query_place_id=ChIJQ63pSTj7mzkRzd9kZjtB4Ic';
 const buyerQuestions=[
   {q:'Where is VG Naturals based?',a:'VG NATURALS PRIVATE LIMITED is based in Aurangabad Jagir, Lucknow, Uttar Pradesh, India. Please call before visiting; product collection or in-person appointments must be confirmed by the team.'},
   {q:'Can a cosmetic manufacturer request a bulk quotation?',a:'Yes. For Lemongrass, Tulsi or Sweet Basil essential oils and hydrosols, send the product name, botanical identity, intended application, quantity and unit, required documents, preferred packaging and delivery PIN code. Available batches, specifications, MOQ and commercial terms are confirmed separately.'},
