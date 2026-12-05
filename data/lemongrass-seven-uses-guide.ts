@@ -7,6 +7,10 @@ export const lemongrassSevenUsesGuide: BuyerGuide = {
   "published": "2026-12-05",
   "updated": "2026-12-05",
   "videoId": "ssfbu3EGF0M",
+  "thumbnail": "/journal/2026-12/7-uses-lemongrass-essential-oil-vg-naturals.webp",
+  "thumbnailAlt": "Seven everyday uses of lemongrass essential oil illustrated with an Indian presenter and lemongrass oil bottle — VG Naturals Botanical Journal.",
+  "thumbnailWidth": 960,
+  "thumbnailHeight": 540,
   "productTags": [
     "lemongrass-essential-oil",
     "lemongrass-natural-room-freshener"
