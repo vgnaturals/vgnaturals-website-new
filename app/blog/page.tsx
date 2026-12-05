@@ -55,7 +55,7 @@ export default function Blog(){
    </tbody></table></div>
   </div>
   <div className="mt-12" aria-labelledby="buyer-questions"><h2 id="buyer-questions">Quick answers for Indian botanical buyers</h2><div className="grid gap-5 md:grid-cols-3 mt-6">{quickAnswers.map(item=><section className="card p-6" key={item.question}><h3 className="text-xl">{item.question}</h3><p className="mt-3 leading-7">{item.answer}</p></section>)}</div><p className="mt-5">Need local pickup or a supply enquiry? <Link href="/contact" className="underline">See the VG Naturals Lucknow address, map and contact details</Link>. If you are based elsewhere in India, send the delivery PIN code so availability and freight can be checked.</p></div>
-  <KnowledgeCards slugs={articles.map(([slug])=>slug)} heading="Knowledge Hub" subtitle="Explore all botanical articles and buyer guides" embedded id="journal-library" showJournalLink={false}/>
+  <KnowledgeCards slugs={articles.map(([slug])=>slug)} heading="Knowledge Hub" subtitle="Explore all botanical articles and buyer guides" embedded id="journal-library" layout="grid" showJournalLink={false}/>
  </section>
  <QuoteStrip/>
  <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema).replace(/</g,'\\u003c')}}/>

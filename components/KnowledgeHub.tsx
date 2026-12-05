@@ -209,10 +209,18 @@ export const knowledgeHubContent: Record<string,HubContent> = {
   }
 };
 
-type CardProps={slugs:string[]; heading?:string; subtitle?:string; intro?:string; question?:string; answer?:string; links?:[string,string][]; embedded?:boolean; id?:string; extraLinks?:ReactNode;showJournalLink?:boolean};
-export function KnowledgeCards({slugs,heading='Knowledge Hub',subtitle='Related botanical reading',intro,question,answer,links=[],embedded=false,id='knowledge-hub',extraLinks,showJournalLink=true}:CardProps){
+type CardProps={slugs:string[]; heading?:string; subtitle?:string; intro?:string; question?:string; answer?:string; links?:[string,string][]; embedded?:boolean; id?:string; extraLinks?:ReactNode;showJournalLink?:boolean; layout?:'carousel'|'grid'};
+export function KnowledgeCards({slugs,heading='Knowledge Hub',subtitle='Related botanical reading',intro,question,answer,links=[],embedded=false,id='knowledge-hub',extraLinks,showJournalLink=true,layout='carousel'}:CardProps){
  const articles=[...new Set(slugs)].flatMap(slug=>buyerGuides[slug]?[{slug,post:buyerGuides[slug]}]:[]);
  if(!articles.length)return null;
+ const cards=articles.map(({slug,post})=><article key={slug} data-journal-slug={slug} className={`${layout==='grid'?'journal-grid-card':'journal-carousel-card'} card min-w-0 overflow-hidden bg-white`}>
+     <Link href={'/blog/'+slug} prefetch={false} className="flex h-full min-w-0 flex-col group focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-800">
+      <div className={`${layout==='grid'?'journal-grid-artwork':'journal-carousel-artwork'} bg-[#edf1e7] overflow-hidden flex items-center justify-center`}>
+       <img src={post.thumbnail||'/catalogue-assets/botanical-farm-field-landscape.jpg'} alt={post.thumbnailAlt||post.title} width={post.thumbnailWidth||960} height={post.thumbnailHeight||540} loading="lazy" decoding="async" className="w-full h-full object-contain"/>
+      </div>
+      <div className="flex flex-1 flex-col p-4 sm:p-5"><p className="eyebrow">{post.videoId?'Video + article':'Botanical guide'}</p><h3 className="mt-2 text-lg leading-snug group-hover:underline">{post.title}</h3><p className="journal-card-summary mt-2 text-sm leading-6 text-[#44543d]">{post.summary}</p><span className="mt-auto pt-4 text-sm font-semibold text-[#214b36]">{post.videoId?'Watch & read article':'Read the guide'} <span aria-hidden="true">→</span></span></div>
+     </Link>
+    </article>);
  return <section id={id} aria-labelledby={id+'-heading'} data-knowledge-hub="true" className={embedded?'my-12':'section container'}>
   <div className="rounded-2xl border border-[#dce5d6] bg-[#f5f7f0] p-4 sm:p-7 lg:p-9">
    <div className="flex flex-wrap items-start justify-between gap-4">
@@ -220,16 +228,8 @@ export function KnowledgeCards({slugs,heading='Knowledge Hub',subtitle='Related 
     {showJournalLink&&<Link href="/blog" className="btn btn-outline shrink-0">Explore Botanical Journal <span aria-hidden="true">→</span></Link>}
    </div>
    {question&&answer&&<div className="mt-6 rounded-xl border border-[#dce5d6] bg-white p-4 sm:p-5"><h3 className="text-lg text-[#214b36]">{question}</h3><p className="mt-2 text-sm leading-7 text-[#44543d]">{answer}</p></div>}
-   <JournalCarousel id={id+'-track'} count={articles.length}>
-    {articles.map(({slug,post})=><article key={slug} data-journal-slug={slug} className="journal-carousel-card card min-w-0 overflow-hidden bg-white">
-     <Link href={'/blog/'+slug} prefetch={false} className="flex h-full min-w-0 flex-col group focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-800">
-      <div className="journal-carousel-artwork bg-[#edf1e7] overflow-hidden flex items-center justify-center">
-       <img src={post.thumbnail||'/catalogue-assets/botanical-farm-field-landscape.jpg'} alt={post.thumbnailAlt||post.title} width={post.thumbnailWidth||960} height={post.thumbnailHeight||540} loading="lazy" decoding="async" className="w-full h-full object-contain"/>
-      </div>
-      <div className="flex flex-1 flex-col p-4 sm:p-5"><p className="eyebrow">{post.videoId?'Video + article':'Botanical guide'}</p><h3 className="mt-2 text-lg leading-snug group-hover:underline">{post.title}</h3><p className="journal-card-summary mt-2 text-sm leading-6 text-[#44543d]">{post.summary}</p><span className="mt-auto pt-4 text-sm font-semibold text-[#214b36]">{post.videoId?'Watch & read article':'Read the guide'} <span aria-hidden="true">→</span></span></div>
-     </Link>
-    </article>)}
-   </JournalCarousel>
+   {layout==='grid'?<div className="journal-library-grid-wrap mt-6"><p className="text-sm text-[#44543d] mb-4">{articles.length} articles</p><div className="journal-library-grid">{cards}</div></div>:<JournalCarousel id={id+'-track'} count={articles.length}>{cards}</JournalCarousel>}
+
    {(!!links.length||extraLinks)&&<nav aria-label="More knowledge resources" className="mt-5 flex flex-wrap gap-x-5 gap-y-3">{links.map(([label,href])=><Link key={href} href={href} className="text-sm font-medium underline text-[#214b36]">{label} <span aria-hidden="true">→</span></Link>)}{extraLinks}</nav>}
   </div>
  </section>;
