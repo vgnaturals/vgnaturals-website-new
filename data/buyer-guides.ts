@@ -115,59 +115,89 @@ buyerGuides["lemongrass-oil-hydrosol-tea-buying-guide"].updated = '2026-10-25';
 buyerGuides["tulsi-vs-basil"].sections.push(...[{"heading": "Are basil and pudina the same?", "text": "No. Sweet basil is Ocimum basilicum; pudina refers to mint, in the genus Mentha. Specify the botanical name when ordering so mint is not substituted for basil."}, {"heading": "What is basil called in India, and is it Tulsi?", "text": "Use Sweet Basil or Ocimum basilicum for this VG Naturals listing. Tulsi is a separate range listed as Ocimum sanctum, also known botanically as Ocimum tenuiflorum. Regional common names can be ambiguous; confirm the species rather than ordering by a translated name alone."}]);
 buyerGuides["tulsi-vs-basil"].updated = '2026-10-25';
 buyerGuides["tulsi-essential-oil-price-bulk-buying-guide"] = {
-  "title": "Tulsi Essential Oil Price & Bulk Buying Guide in India",
-  "summary": "Compare Tulsi essential oil retail packs and bulk quotation requirements, distinguish cooking oils and blends, and prepare a sourcing brief for VG Naturals in Lucknow.",
-  "updated": "2026-10-25",
+  "title": "How Much Does 1 kg of Tulsi Cost in India? Essential Oil & Fresh Leaves",
+  "summary": "VG Naturals quotes Tulsi essential oil at ₹6,000/kg and fresh Tulsi leaves at ₹200/kg. Compare Ocimum sanctum identity, quality specifications and bulk buying in India.",
+  "updated": "2026-12-06",
   "sections": [
     {
-      "heading": "Which Tulsi oil are you buying?",
-      "text": "VG Naturals lists Tulsi Essential Oil as Ocimum sanctum. Start with that botanical identity and the essential-oil format. A search for Tulsi oil price can also return cooking oils, hair-oil blends and other branded products. Their prices are not like-for-like comparisons with this ingredient."
+      "heading": "How much does 1 kg of Tulsi cost in India?",
+      "text": "At VG Naturals Pvt Ltd in Lucknow, Uttar Pradesh, the quoted price on 6 December 2026 is ₹200 per kg for fresh Tulsi leaves and ₹6,000 per kg for Tulsi essential oil (Ocimum sanctum). These are two different botanical product forms, not a single market-wide rate. Confirm availability, packaging, applicable taxes, freight and final order terms with our team before purchasing. For recurring or larger requirements, ask for a quotation in the appropriate unit."
     },
     {
-      "heading": "What is the Tulsi essential oil price for 1 kg or 15 kg?",
-      "text": "Request a current bulk quotation for the exact quantity and unit. The website lists retail packs; it does not publish a daily commodity rate or a guaranteed 1 kg or 15 kg rate. Include the botanical identity, intended use, documentation needs and delivery PIN code."
+      "heading": "What is Tulsi (Ocimum sanctum)?",
+      "text": "Tulsi, also called Holy Basil or Sacred Basil, belongs to the mint family, Lamiaceae. Ocimum sanctum is a scientific synonym of Ocimum tenuiflorum, the accepted botanical name recorded by Royal Botanic Gardens, Kew. Tulsi has longstanding cultural and agricultural significance in India and is also of interest to manufacturers sourcing aromatic botanical materials. Sweet Basil (Ocimum basilicum) is a distinct species. When comparing oils or fresh leaves, specify the scientific name rather than relying only on common names."
     },
     {
-      "heading": "Is Tulsi essential oil the same as Tulsi-branded cooking oil?",
-      "text": "No. This VG Naturals product is Tulsi Essential Oil, listed as Ocimum sanctum. Cooking oils sold under a Tulsi brand name, infused hair oils and multi-herb blends are different products. Compare the product form and botanical specification before comparing prices."
+      "heading": "Why does Tulsi essential oil cost more than fresh leaves?",
+      "text": "Fresh leaves are harvested plant material containing water, whereas essential oil is a concentrated aromatic extract. Distillation involves handling plant biomass, heating, condensation, separation and appropriate storage. Recovery depends on the cultivar, growing conditions, harvest stage, moisture and extraction process. Labour, energy, equipment and packaging all affect the cost of processing. Do not calculate a fixed leaf-to-oil conversion ratio from our listed prices: these are separate commercial offers, not a measured production yield."
     },
     {
-      "heading": "Which Tulsi oil specifications should a bulk buyer request?",
-      "text": "Confirm botanical identity, extraction method, batch composition, packaging, storage instructions and available technical documents. Tell us any constituent limits or certification requirements before ordering; no fixed composition or certification is implied by the product name."
+      "heading": "What affects the price of Tulsi essential oil?",
+      "text": "Compare the exact botanical species, plant part, extraction method, chemical profile, batch quality and purchase quantity. Tulsi oils can contain constituents such as eugenol and beta-caryophyllene; composition varies with cultivar and chemotype. A higher price alone does not establish purity, and a lower price does not prove adulteration. Request available batch information and discuss the specifications needed for your intended application. Ask whether a Certificate of Analysis or GC-MS data can be provided if required. No particular constituent percentage, certification or laboratory result is implied by the price."
     },
     {
-      "heading": "Can cosmetic and fragrance businesses enquire about Tulsi oil?",
-      "text": "Yes. Send a formulation brief, quantity, intended application and destination. Ingredient evaluation and finished-product suitability are separate checks; the product is not offered here as a treatment for diabetes, infection or other medical conditions."
+      "heading": "Is Tulsi essential oil the same as cooking oil or a herbal blend?",
+      "text": "No. Tulsi essential oil is not a Tulsi-branded edible oil, infused hair oil or mixed herbal formulation. These products have different compositions and intended uses, and their advertised rates are not like-for-like comparisons. Likewise, a kilogram measures mass, while a litre measures volume. Ask about density if conversion is needed; do not assume that one litre of essential oil weighs one kilogram. Retail evaluation packs have separately listed prices and should not be extrapolated into a kilogram quote."
     },
     {
-      "heading": "How do I compare price per kg with price per litre?",
-      "text": "Keep weight and volume separate when requesting quotations. Ask the supplier to state the priced unit, net quantity, packaging and any density basis used for conversion. Compare the final quotation, including applicable taxes and freight, for the same product specification and quantity."
+      "heading": "What are the commercial uses of Tulsi oil?",
+      "text": "Fragrance, soap, cosmetic and personal-care formulators may evaluate Tulsi essential oil as an aromatic botanical ingredient. The suitability of a particular batch depends on its composition and the intended formulation. Essential oil is concentrated and should not be ingested or applied undiluted without appropriate professional guidance. Manufacturers must assess safe use, compatibility, applicable restrictions and finished-product stability. We do not present this ingredient as a treatment for a medical condition or imply that its botanical name alone establishes safety for any specific use."
     },
     {
-      "heading": "How can I order an evaluation pack before bulk procurement?",
-      "text": "Use the product link below to see the current retail pack sizes and prices. Packaging and courier charges are additional. Evaluate the supplied material against your requirements before discussing a repeat or larger order; sample purchase does not reserve future stock or fix future bulk pricing."
+      "heading": "How can businesses source fresh Tulsi leaves?",
+      "text": "Fresh Tulsi leaves (Ocimum sanctum) are quoted at ₹200 per kg. For herbal ingredient processing, botanical extraction or research, communicate the required plant material, quantity, delivery window and handling preferences. Fresh leaves are perishable, so transit conditions and storage arrangements matter. If purchasing for food or herbal tea production, confirm the required food-grade documentation and regulatory suitability separately. Do not substitute the essential oil for a labelled beverage ingredient. For repeat orders, discuss the expected schedule and confirm availability for each delivery."
     },
     {
-      "heading": "Can buyers outside Lucknow request supply?",
-      "text": "Yes. VG Naturals welcomes enquiries across India from its Lucknow base. Send product name, quantity and unit, application, required documents, packaging preference, delivery city and PIN code, and required date. The team confirms delivery feasibility, MOQ, stock and dispatch terms in the quotation."
+      "heading": "How to choose a Tulsi supplier in India",
+      "text": "Start with a sourcing brief: botanical identity, product form, intended application, quantity and unit, desired packaging, required documents, delivery PIN code and required date. Compare quotations on the same basis, including taxes and freight. For oil, evaluate an appropriate sample against your specifications where necessary. For fresh leaves, clarify the harvest condition and transit requirements. VG Naturals welcomes enquiries from manufacturers, wholesalers, distributors and botanical ingredient buyers from its Lucknow base. Supply feasibility and dispatch dates are confirmed individually."
+    },
+    {
+      "heading": "Frequently asked questions: Tulsi oil and fresh leaves",
+      "text": "What is the price of 1 kg Tulsi oil? VG Naturals quotes ₹6,000/kg as of 6 December 2026. What is the price of fresh Tulsi leaves? The quoted rate is ₹200/kg. Are Ocimum sanctum and Ocimum tenuiflorum the same? Yes, the former is a synonym of the accepted name. Is Tulsi the same as sweet basil? No; sweet basil is Ocimum basilicum. Can I order 15 kg or arrange recurring supply? Send the exact quantity and intended use to request a quotation; no stock or delivery guarantee is implied."
+    },
+    {
+      "heading": "Where can I buy Tulsi essential oil and leaves in Lucknow?",
+      "text": "Contact VG Naturals Private Limited through www.vgnaturals.com or phone/WhatsApp +91 90442 10088. Email vgnaturalspvtltd@gmail.com with your product, quantity, delivery location and specification requirements. Explore the Tulsi botanical range and separate product listings below. The kilogram prices are company-specific quotes dated 6 December 2026, not guaranteed daily commodity rates or a claim about all Indian suppliers. Pure • Natural • Organic Care is our brand tagline, not a statement that a particular batch is certified organic."
     }
   ],
   "links": [
     {
       "href": "/products/tulsi-essential-oil",
-      "label": "Tulsi oil: current packs and prices"
+      "label": "Tulsi essential oil – packs and enquiries"
+    },
+    {
+      "href": "/products/fresh-tulsi-leaves",
+      "label": "Fresh Tulsi leaves – packs and enquiries"
     },
     {
       "href": "/botanicals/tulsi",
-      "label": "Compare all Tulsi products"
+      "label": "Explore all Tulsi products"
+    },
+    {
+      "href": "/blog/fresh-tulsi-leaves-buying-guide",
+      "label": "Fresh Tulsi sourcing guide"
     },
     {
       "href": "/blog/tulsi-vs-basil",
-      "label": "Tulsi versus Basil"
+      "label": "Tulsi versus sweet basil"
+    },
+    {
+      "href": "/blog/what-is-tulsi-benefits-uses",
+      "label": "Tulsi botanical information"
     },
     {
       "href": "/bulk-supply?product=Tulsi%20Essential%20Oil",
-      "label": "Request a Tulsi oil bulk quotation"
+      "label": "Request a Tulsi bulk quotation"
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://powo.science.kew.org/",
+      "label": "Royal Botanic Gardens, Kew – Plants of the World Online (Ocimum tenuiflorum)"
+    },
+    {
+      "href": "https://bioinfo.cimap.res.in/aromadb/",
+      "label": "CSIR-CIMAP Aroma Database – aromatic plant varieties"
     }
   ]
 };
@@ -294,7 +324,7 @@ buyerGuides["fresh-tulsi-leaves-buying-guide"] = {
     },
     {
       "heading": "What is the price of fresh Tulsi leaves per kg?",
-      "text": "See the current 500 g pack price on this page. For 1 kg, larger quantities or recurring supply, request a separate quotation with the total weight and delivery schedule. Packaging and courier charges are extra. A retail pack price does not establish a wholesale rate."
+      "text": "VG Naturals quotes fresh Tulsi leaves at ₹200 per kg as of 6 December 2026. The listed 500 g retail pack has a separate price. Confirm availability, packaging, applicable taxes, courier charges and delivery schedule before ordering. For recurring or larger quantities, request a quotation."
     },
     {
       "heading": "Should I buy fresh Tulsi leaves or a Tulsi tea pouch?",
@@ -609,8 +639,8 @@ const journalArtwork: Record<string, Pick<BuyerGuide, "seoTitle" | "seoDescripti
     "thumbnailHeight": 700
   },
   "tulsi-essential-oil-price-bulk-buying-guide": {
-    "seoTitle": "Tulsi Essential Oil Price & Bulk Buying Guide in India",
-    "seoDescription": "Compare Tulsi essential oil pack prices and bulk quotation requirements, including botanical identity, specifications, quantity, MOQ and freight.",
+    "seoTitle": "Tulsi Price per KG: Oil ₹6,000, Fresh Leaves ₹200",
+    "seoDescription": "Tulsi essential oil ₹6,000/kg and fresh leaves ₹200/kg at VG Naturals, Lucknow. Compare Ocimum sanctum quality, pricing and bulk buying.",
     "thumbnail": "/journal/2026-12/tulsi-essential-oil-price-bulk-buying-guide-vg-naturals.webp",
     "thumbnailAlt": "Indian presenter with holy basil and a Tulsi essential oil bottle — VG Naturals Botanical Journal.",
     "thumbnailWidth": 640,
