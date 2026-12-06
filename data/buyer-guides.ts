@@ -641,10 +641,10 @@ const journalArtwork: Record<string, Pick<BuyerGuide, "seoTitle" | "seoDescripti
   "tulsi-essential-oil-price-bulk-buying-guide": {
     "seoTitle": "Tulsi Price per KG: Oil ₹6,000, Fresh Leaves ₹200",
     "seoDescription": "Tulsi essential oil ₹6,000/kg and fresh leaves ₹200/kg at VG Naturals, Lucknow. Compare Ocimum sanctum quality, pricing and bulk buying.",
-    "thumbnail": "/journal/2026-12/tulsi-essential-oil-price-bulk-buying-guide-vg-naturals.webp",
-    "thumbnailAlt": "Indian presenter with holy basil and a Tulsi essential oil bottle — VG Naturals Botanical Journal.",
-    "thumbnailWidth": 640,
-    "thumbnailHeight": 700
+    "thumbnail": "/journal/2026-12/tulsi-essential-oil-price-vg-naturals.webp",
+    "thumbnailAlt": "VG Naturals Tulsi essential oil price ₹6,000 per kg, with Ocimum sanctum leaves, illustrated oil bottle and bulk enquiry contact details.",
+    "thumbnailWidth": 1200,
+    "thumbnailHeight": 800
   },
   "essential-oil-bulk-buying": {
     "seoTitle": "Questions to Ask Before Buying Essential Oils in Bulk",
