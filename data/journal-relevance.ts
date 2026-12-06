@@ -14,7 +14,7 @@ const scope: Record<string, Scope> = {
  'tulsi-vs-basil': {productTags:['tulsi-essential-oil','tulsi-hydrosol','herbal-tulsi-tea-pouch','fresh-tulsi-leaves','basil-essential-oil','basil-hydrosol','basil-tea-bags','fresh-basil-leaves'],categoryTags:['essential-oils','hydrosols','herbal-teas','fresh-botanicals'],botanicalTags:['tulsi','basil']},
  'essential-oil-bulk-buying': {categoryTags:['essential-oils'],general:true},
  'what-is-a-hydrosol': {categoryTags:['hydrosols'],general:true},
- 'tulsi-essential-oil-price-bulk-buying-guide': {productTags:['tulsi-essential-oil'],categoryTags:['essential-oils'],botanicalTags:['tulsi']},
+ 'tulsi-essential-oil-price-bulk-buying-guide': {productTags:['tulsi-essential-oil','fresh-tulsi-leaves'],categoryTags:['essential-oils','fresh-botanicals'],botanicalTags:['tulsi']},
  'fresh-basil-leaves-buying-storage-guide': {productTags:['fresh-basil-leaves'],categoryTags:['fresh-botanicals'],botanicalTags:['basil']},
  'fresh-tulsi-leaves-buying-guide': {productTags:['fresh-tulsi-leaves','herbal-tulsi-tea-pouch'],categoryTags:['fresh-botanicals','herbal-teas'],botanicalTags:['tulsi']},
  'essential-oils-hydrosols-cosmetic-soap-manufacturers-india': {categoryTags:['essential-oils','hydrosols'],general:true},
