@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import {Facebook, Instagram, Mail, MapPin, MessageCircle, Phone} from 'lucide-react';
+import {Facebook, Instagram, Mail, MapPin, MessageCircle, Phone, Youtube} from 'lucide-react';
 import styles from './Footer.module.css';
 import {cities,pinMap} from '@/data/cities';
 const explore = [['/products','All products'],['/categories','Categories'],['/botanicals/chamomile','Chamomile range'],['/botanicals/vetiver','Vetiver range'],['/about','About us'],['/blog','Botanical Journal']];
@@ -31,9 +31,10 @@ export default function Footer(){
     <Link href="/" className={styles.logo} aria-label="VG Naturals home"><img src="/catalogue-assets/vg-naturals-leaf-gold-logo.png" alt="VG Naturals" width={88} height={88} loading="lazy"/></Link>
     <p className={styles.tagline}>Pure • Natural • Organic Care</p><p className={styles.description}><strong>From Our Farm to Your Product.</strong> We cultivate selected crops on our own land and connect farming with extraction, distillation and development of essential oils, hydrosols and natural products in Lucknow, India.</p>
     <div className={styles.socials}>
-     <a href="https://www.instagram.com/vgnaturalspvtltd/" aria-label="VG Naturals on Instagram"><Instagram size={19} aria-hidden="true"/></a>
-     <a href="https://www.facebook.com/profile.php?id=61593880927070" aria-label="VG Naturals on Facebook"><Facebook size={19} aria-hidden="true"/></a>
-     <a href={whatsapp} aria-label="Chat with VG Naturals on WhatsApp"><MessageCircle size={19} aria-hidden="true"/></a>
+     <a href="https://www.instagram.com/vgnaturalspvtltd/" target="_blank" rel="noopener noreferrer" aria-label="VG Naturals on Instagram"><Instagram size={19} aria-hidden="true"/></a>
+     <a href="https://www.facebook.com/profile.php?id=61593880927070" target="_blank" rel="noopener noreferrer" aria-label="VG Naturals on Facebook"><Facebook size={19} aria-hidden="true"/></a>
+     <a href="https://www.youtube.com/@vgnaturals" target="_blank" rel="noopener noreferrer" aria-label="VG Naturals on YouTube"><Youtube size={19} aria-hidden="true"/></a>
+     <a href={whatsapp} target="_blank" rel="noopener noreferrer" aria-label="Chat with VG Naturals on WhatsApp"><MessageCircle size={19} aria-hidden="true"/></a>
     </div>
    </div>
    <nav className={styles.linkGroup} aria-label="Footer explore"><h3>Explore</h3><ul>{explore.map(([href,label])=><li key={href}><Link href={href}>{label}</Link></li>)}</ul></nav>
