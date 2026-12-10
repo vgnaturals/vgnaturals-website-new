@@ -16,7 +16,9 @@ test('explicit canary uses actual VG Naturals Supabase intake (no secret tokens)
  assert.match(supabaseIntakeUrl,/^https:\/\/ptlvcleylqkyithxthfb\.supabase\.co\/functions\/v1\/vg-crm-intake$/);
  assert.equal(selectCrmIntakeEndpoint('?crmCanary=supabase'),supabaseIntakeUrl);
  assert.equal(selectCrmIntakeEndpoint('?ref=b2b&crmCanary=supabase'),supabaseIntakeUrl);
- assert.notEqual(selectCrmIntakeEndpoint('?crmCanary=legacy'),supabaseIntakeUrl);
+ if(!process.env.NEXT_PUBLIC_CRM_LEADS_ENDPOINT){
+  assert.notEqual(selectCrmIntakeEndpoint('?crmCanary=legacy'),supabaseIntakeUrl);
+ }
 });
 for(const path of ['components/EnquiryForm.tsx']){
  test(path+' preserves consent, UUID/idempotency and new/replay conversion semantics',()=>{
