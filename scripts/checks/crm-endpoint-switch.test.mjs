@@ -3,12 +3,14 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {selectCrmIntakeEndpoint,selectCheckoutCrmIntakeEndpoint,supabaseIntakeUrl,currentIntakeFallback} from '../../lib/crm-intake-routing.ts';
 
-test('P0 default production intake remains unchanged until live Supabase E2E acceptance',()=>{
- // The production environment may override to another approved endpoint:
- // normal path never selects canary without explicit URL query.
+test('P0 intake uses verified env override when configured, otherwise preserves fallback until cutover',()=>{
+ // The production environment may override to the verified Supabase intake endpoint:
+ // normal path without env override never selects canary without explicit URL query.
  const baseline=selectCrmIntakeEndpoint('');
  assert.equal(baseline,process.env.NEXT_PUBLIC_CRM_LEADS_ENDPOINT||currentIntakeFallback);
- assert.notEqual(baseline,supabaseIntakeUrl);
+ if(!process.env.NEXT_PUBLIC_CRM_LEADS_ENDPOINT){
+  assert.notEqual(baseline,supabaseIntakeUrl);
+ }
 });
 test('explicit canary uses actual VG Naturals Supabase intake (no secret tokens)',()=>{
  assert.match(supabaseIntakeUrl,/^https:\/\/ptlvcleylqkyithxthfb\.supabase\.co\/functions\/v1\/vg-crm-intake$/);
