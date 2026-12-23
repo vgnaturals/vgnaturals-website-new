@@ -5,6 +5,7 @@ import { products } from './products.ts';
 // A general guide is reusable for its documented product format, not an unrelated crop.
 type Scope = { productTags?: string[]; categoryTags?: string[]; botanicalTags?: string[]; general?: boolean };
 const scope: Record<string, Scope> = {
+ 'lemongrass-oil-ko-kis-tarah-se-use-kiye-ja-sakta-hai': {productTags:["lemongrass-essential-oil", "lemongrass-hydrosol", "lemongrass-tea-bags", "lemongrass-natural-room-freshener"],categoryTags:["essential-oils", "hydrosols", "herbal-teas", "home-care"],botanicalTags:["lemongrass"]},
  'lemongrass-tea-vs-tulsi-tea-winter': {productTags:['lemongrass-tea-bags','herbal-tulsi-tea-pouch','fresh-tulsi-leaves'],categoryTags:['herbal-teas','fresh-botanicals'],botanicalTags:['lemongrass','tulsi']},
  'chamomile-uses-benefits-safety': {productTags:['german-chamomile-oil','chamomile-hydrosol','chamomile-flowers'],categoryTags:['essential-oils','hydrosols','agriculture'],botanicalTags:['chamomile']},
  'lemongrass-oil-benefits-uses-side-effects': {productTags:['lemongrass-essential-oil','lemongrass-hydrosol','lemongrass-natural-room-freshener','lemongrass-tea-bags'],categoryTags:['essential-oils','hydrosols','home-care','herbal-teas'],botanicalTags:['lemongrass']},
