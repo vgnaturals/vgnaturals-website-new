@@ -1,3 +1,4 @@
+import { whyMarketLemongrassEssentialOilIsOftenAdulteratedBuyerGuideGuide } from './why-market-lemongrass-essential-oil-is-often-adulterated-buyer-guide-guide.ts';
 import { lemongrassOilKoKisTarahSeUseKiyeJaSaktaHaiGuide } from './lemongrass-oil-ko-kis-tarah-se-use-kiye-ja-sakta-hai-guide.ts';
 import { lemongrassSevenUsesGuide } from './lemongrass-seven-uses-guide.ts';
 import { lemongrassPurityGuide } from './lemongrass-purity-guide.ts';
@@ -8,6 +9,7 @@ import { basilBenefitsGuide } from './basil-benefits-guide.ts';
 import { tulsiBenefitsGuide } from './tulsi-benefits-guide.ts';
 export type BuyerGuide={title:string;summary:string;sections:{heading:string;text:string}[];links:{href:string;label:string}[];updated?:string;published?:string;sources?:{href:string;label:string}[];videoId?:string;thumbnail?:string;thumbnailAlt?:string;seoTitle?:string;seoDescription?:string;thumbnailWidth?:number;thumbnailHeight?:number;botanicalTags?:string[];categoryTags?:string[];productTags?:string[]};
 export const buyerGuides:Record<string,BuyerGuide>={
+ 'why-market-lemongrass-essential-oil-is-often-adulterated-buyer-guide':whyMarketLemongrassEssentialOilIsOftenAdulteratedBuyerGuideGuide,
  'lemongrass-oil-ko-kis-tarah-se-use-kiye-ja-sakta-hai':lemongrassOilKoKisTarahSeUseKiyeJaSaktaHaiGuide,
  '7-uses-lemongrass-essential-oil':lemongrassSevenUsesGuide,
  'how-to-identify-pure-lemongrass-essential-oil':lemongrassPurityGuide,
